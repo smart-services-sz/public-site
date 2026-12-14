@@ -1,6 +1,6 @@
 window.SMARTSERVICE_DECK = {
   "title": "SmartService",
-  "durationMinutes": 15,
+  "durationMinutes": 14,
   "author": "Santiago Nahuel Zavatti",
   "basis": "Guía de estudio, apertura y capítulos 1–5 (pp. 3–26), tesis actualizada el 1 de diciembre de 2026",
   "slides": [
@@ -585,33 +585,33 @@ window.SMARTSERVICE_DECK = {
       "title": "Dónde se crea el valor y qué no puede fallar",
       "duration": 45,
       "kind": "cards",
-      "subtitle": "",
+      "subtitle": "Dos cadenas conectadas: la nuestra sostiene el servicio; la del municipio resuelve el reclamo",
       "keywords": [
-        "Cadena del proveedor",
-        "Cadena municipal",
-        "Factores críticos",
-        "Fortalezas y límites"
+        "Qué es la cadena de valor",
+        "Nuestra cadena",
+        "Cadena del municipio",
+        "Factores críticos"
       ],
       "data": {
         "items": [
           {
-            "title": "Cadena del proveedor",
-            "detail": "Relevar → configurar → capacitar → sostener y medir cada municipio"
+            "title": "Qué es la cadena de valor",
+            "detail": "Los pasos que convierten el trabajo en utilidad: si un paso falla, el valor se pierde"
           },
           {
-            "title": "Cadena municipal",
-            "detail": "Recibir → asignar → intervenir → comunicar: el valor se juega en los traspasos"
+            "title": "Nuestra cadena",
+            "detail": "Relevar → configurar → capacitar → sostener"
+          },
+          {
+            "title": "Cadena del municipio",
+            "detail": "Recibir → asignar → intervenir → comunicar"
           },
           {
             "title": "Factores críticos",
-            "detail": "Adecuación al problema · adopción · confianza técnica · sostenibilidad · permanencia"
-          },
-          {
-            "title": "Fortalezas y límites",
-            "detail": "Conocimiento local y capacidad técnica, frente a poca trayectoria y dependencia del fundador"
+            "detail": "Lo que no puede fallar: que se contrate, que se use y que se pueda sostener"
           }
         ],
-        "bottom": "Registrar bien una luminaria sirve poco si nadie queda responsable de atenderla."
+        "bottom": "El valor se juega en los traspasos: registrar bien una luminaria sirve poco si nadie queda responsable."
       },
       "source": {
         "guidePages": [
@@ -623,11 +623,12 @@ window.SMARTSERVICE_DECK = {
         "note": ""
       },
       "notes": {
-        "opening": "La cadena de valor muestra dónde se produce la utilidad; los factores críticos, qué condición puede comprometer el negocio aunque el resto funcione.",
+        "opening": "Idea simple para recordar: la cadena de valor son los pasos que convierten el trabajo en utilidad. Hay dos cadenas conectadas: la nuestra sostiene el servicio y la del municipio resuelve el reclamo.",
         "cues": [
-          "Dos cadenas conectadas: la del proveedor sostiene el servicio; la municipal resuelve el reclamo.",
-          "Mejora temprana medible: tiempo desde el registro válido hasta la asignación y proporción de casos con responsable.",
-          "Quince factores en cinco grupos: por qué contratar, cómo lograr uso, cómo sostener la operación, cómo escalar y cómo renovar.",
+          "Nuestra cadena: relevar necesidades, configurar el municipio, capacitar usuarios y sostener el servicio midiendo resultados.",
+          "Cadena municipal: recibir, clasificar, asignar, intervenir, registrar y comunicar. El valor se pierde en los traspasos.",
+          "Factor crítico: condición cuya falla compromete el negocio aunque el resto funcione. Los quince de la tesis se agrupan en cinco: por qué contratar, cómo lograr uso, cómo sostener, cómo escalar y cómo renovar.",
+          "Fortalezas: conocimiento local y capacidad técnica. Límites: poca trayectoria, recursos y dependencia del fundador.",
           "El tiempo total de reparación depende también de cuadrillas, vehículos y materiales: no atribuirlo todo al software."
         ],
         "transition": "El FODA transforma estas observaciones en decisiones.",
@@ -684,9 +685,10 @@ window.SMARTSERVICE_DECK = {
         "cues": [
           "Fortalezas y debilidades son propias; oportunidades y amenazas provienen del entorno.",
           "El MVP desarrollado con los cuatro flujos es una fortaleza, pero el impacto aún debe validarse.",
-          "Ejemplo: depender de un municipio es debilidad; su recorte presupuestario es amenaza."
+          "Ejemplo: depender de un municipio es debilidad; su recorte presupuestario es amenaza.",
+          "Cruces en una frase: FO medir en territorio, DO construir confianza, FA competir con evidencia, DA cuidar recursos y caja."
         ],
-        "transition": "Lo importante es qué hacemos con ese diagnóstico.",
+        "transition": "Ese diagnóstico orienta una entrada gradual: veamos el mercado inicial.",
         "question": "¿Qué diferencia una debilidad de una amenaza?",
         "answer": "La debilidad es interna; la amenaza es externa.",
         "caution": ""
@@ -695,65 +697,8 @@ window.SMARTSERVICE_DECK = {
       "order": 12
     },
     {
-      "id": "cruces",
-      "section": "03 · Análisis FODA · 3.2–3.3",
-      "title": "Del diagnóstico a las decisiones",
-      "duration": 40,
-      "kind": "cards",
-      "subtitle": "",
-      "keywords": [
-        "FO",
-        "DO",
-        "FA",
-        "DA"
-      ],
-      "data": {
-        "items": [
-          {
-            "title": "FO · Aprender en territorio",
-            "detail": "Usar el conocimiento local para medir el circuito en un piloto con evidencia"
-          },
-          {
-            "title": "DO · Construir confianza",
-            "detail": "Sumar trayectoria con validación documentada y propuestas a organismos con presupuesto"
-          },
-          {
-            "title": "FA · Competir con evidencia",
-            "detail": "Servicio verificable: tareas completas y costo total, no promesas de funciones"
-          },
-          {
-            "title": "DA · Cuidar recursos",
-            "detail": "Limitar personalización, controlar consumos y reservar caja ante demoras"
-          }
-        ],
-        "bottom": "FO y DA comienzan juntos: producir evidencia también cuesta dinero y horas."
-      },
-      "source": {
-        "guidePages": [
-          19,
-          20
-        ],
-        "thesisPages": "200–211",
-        "note": ""
-      },
-      "notes": {
-        "opening": "La prioridad es aprovechar fortalezas para validar, mientras se contienen los riesgos.",
-        "cues": [
-          "FO y DA comienzan juntos: producir evidencia y controlar recursos.",
-          "DO construye cartera calificada; FA usa lo aprendido para competir.",
-          "Industria atractiva por recurrencia y reutilización, condicionada a contratación, adopción y cobranza."
-        ],
-        "transition": "Con esta estrategia podemos delimitar el mercado inicial.",
-        "question": "¿Cuándo expandir?",
-        "answer": "Cuando haya uso, resultados, contribución y soporte suficientes.",
-        "caution": ""
-      },
-      "appendix": false,
-      "order": 13
-    },
-    {
       "id": "donde-empezar",
-      "order": 14,
+      "order": 13,
       "appendix": false,
       "section": "04 · Segmentación · 4.1",
       "title": "Un mercado inicial bien delimitado",
@@ -814,7 +759,7 @@ window.SMARTSERVICE_DECK = {
     },
     {
       "id": "quien-compra",
-      "order": 15,
+      "order": 14,
       "appendix": false,
       "section": "04 · Segmentación · 4.2–4.3",
       "title": "Un comprador, múltiples usuarios",
@@ -876,7 +821,7 @@ window.SMARTSERVICE_DECK = {
     },
     {
       "id": "evidencia-local",
-      "order": 16,
+      "order": 15,
       "appendix": false,
       "section": "04 · Segmentación · 4.4",
       "title": "Funes: evidencia de actividad real",
@@ -991,11 +936,11 @@ window.SMARTSERVICE_DECK = {
         "caution": ""
       },
       "appendix": false,
-      "order": 17
+      "order": 16
     },
     {
       "id": "proximos-hitos",
-      "order": 18,
+      "order": 17,
       "appendix": false,
       "section": "05 · Plan de acción · 5.2",
       "title": "Seis meses para decidir la continuidad",
@@ -1058,7 +1003,7 @@ window.SMARTSERVICE_DECK = {
     },
     {
       "id": "piloto",
-      "order": 19,
+      "order": 18,
       "appendix": false,
       "section": "05 · Plan de acción · 5.2",
       "title": "Medir antes de crecer",
@@ -1110,7 +1055,7 @@ window.SMARTSERVICE_DECK = {
     },
     {
       "id": "gantt",
-      "order": 20,
+      "order": 19,
       "appendix": false,
       "section": "05 · Plan de acción · 5.2",
       "title": "Del piloto a la expansión en 24 meses",
@@ -1150,7 +1095,7 @@ window.SMARTSERVICE_DECK = {
     },
     {
       "id": "cierre",
-      "order": 21,
+      "order": 20,
       "appendix": false,
       "section": "Cierre · Primera parte",
       "title": "De la oportunidad a una prueba real",
