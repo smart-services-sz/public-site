@@ -154,7 +154,7 @@ window.SMARTSERVICE_DECK = {
           "Seguir el ejemplo de la luminaria: registrar ubicación y datos, asignar trabajo territorial, dejar evidencia y comunicar el estado.",
           "La IA asiste interpretación y clasificación. Las decisiones y correcciones siguen bajo control humano.",
           "Cada traspaso conserva responsable e historial. Eso permite reconstruir qué pasó y qué falta.",
-          "Presentar este esquema como el circuito comercial propuesto. La primera etapa está descrita como implementada para creación y rutas; el resto y la aceptación integral se explican al mostrar el estado actual."
+          "Presentar este esquema como el circuito comercial: los cuatro flujos ya están desarrollados en el MVP; la validación en uso municipal real se explica al mostrar el estado actual."
         ],
         "transition": "Para llevar ese circuito al municipio, partimos de una base desarrollada y de una validación pendiente.",
         "question": "¿El sistema garantiza que se repare la luminaria?",
@@ -167,42 +167,42 @@ window.SMARTSERVICE_DECK = {
       "order": 4,
       "appendix": false,
       "section": "01 · Descripción general · 1.2",
-      "title": "De la propuesta al servicio municipal",
+      "title": "Del desarrollo al servicio municipal",
       "subtitle": "",
       "kind": "status",
       "keywords": [
-        "Desarrollo inicial",
-        "Aceptación municipal",
-        "Precio por validar"
+        "MVP completo",
+        "Piloto municipal",
+        "Validación comercial"
       ],
       "data": {
         "columns": [
           {
             "title": "Base desarrollada",
             "items": [
-              "Creación del reclamo",
-              "Generación y asignación de rutas"
+              "MVP con los cuatro flujos",
+              "Creación, rutas, intervención y comunicación"
             ],
             "state": "built"
           },
           {
-            "title": "Alcance previsto",
+            "title": "Próximo paso operativo",
             "items": [
-              "Intervención y cierre",
-              "Comunicación y seguimiento"
+              "Piloto en un municipio",
+              "Uso real del circuito y medición de resultados"
             ],
             "state": "planned"
           },
           {
             "title": "Próximo paso comercial",
             "items": [
-              "Circuito completo en uso",
-              "Adopción y disposición a pagar"
+              "Aceptación y contratación",
+              "Adopción, disposición a pagar y primer contrato"
             ],
             "state": "pending"
           }
         ],
-        "caption": "Servicio en validación operativa y comercial"
+        "caption": "Producto desarrollado · validación operativa y comercial en curso"
       },
       "duration": 35,
       "source": {
@@ -214,16 +214,16 @@ window.SMARTSERVICE_DECK = {
         "note": ""
       },
       "notes": {
-        "opening": "La propuesta parte de una base desarrollada y necesita validar el servicio completo con un municipio.",
+        "opening": "El MVP ya está desarrollado con los cuatro flujos núcleo; el próximo paso es validarlo en uso municipal real.",
         "cues": [
-          "Separar los tres estados: construir una función, documentar una evolución y lograr aceptación en uso real.",
-          "La tesis describe como implementados la creación del reclamo y la generación y asignación de rutas.",
-          "La intervención, el cierre y las comunicaciones están documentados en la segunda etapa. La aceptación municipal de los cuatro flujos permanece pendiente.",
+          "Los cuatro flujos están construidos: creación del reclamo, rutas optimizadas, intervención con cierre y comunicación al vecino.",
+          "Distinguir desarrollo de aceptación: una función construida todavía debe demostrarse en uso real con el municipio.",
+          "El piloto mide uso por rol, tiempos de asignación, calidad del registro y esfuerzo de soporte sobre reclamos reales.",
           "No hay ingresos recurrentes acreditados. Las cifras de clientes, cobros y retorno del modelo son proyecciones."
         ],
         "transition": "Veamos qué puede diferenciar esta propuesta para el municipio.",
         "question": "¿La solución ya funciona completa en un municipio?",
-        "answer": "La guía no acredita aceptación municipal integral. Describe implementación inicial para creación y rutas y especificaciones para intervención y comunicación. El avance debe demostrarse con una versión y recorridos reproducibles antes de ampliar la operación.",
+        "answer": "El desarrollo de los cuatro flujos está completo. Lo que falta es la validación en uso municipal real: adopción por rol, resultados medidos y disposición a pagar. Esa validación es el objetivo del piloto.",
         "caution": ""
       }
     },
@@ -239,7 +239,7 @@ window.SMARTSERVICE_DECK = {
         "Circuito completo",
         "Configuración local",
         "Acompañamiento",
-        "Costo de servir"
+        "Especialización municipal"
       ],
       "data": {
         "lead": "La ventaja se demuestra en la operación",
@@ -257,8 +257,8 @@ window.SMARTSERVICE_DECK = {
             "detail": "Capacitación por rol, seguridad de datos y soporte cercano"
           },
           {
-            "title": "Sostenibilidad",
-            "detail": "Implementación repetible y precio que cubre el costo de servir"
+            "title": "Especialización municipal",
+            "detail": "Áreas, categorías y roles de cada gobierno local se configuran sin desarrollos a medida"
           }
         ],
         "comparison": "La ventaja se demuestra comparando tareas completas y costo total frente a cada alternativa"
@@ -655,7 +655,7 @@ window.SMARTSERVICE_DECK = {
         "items": [
           {
             "title": "F · Fortalezas",
-            "detail": "Conocimiento del circuito local, capacidad técnica y diseño que une los cuatro flujos"
+            "detail": "Conocimiento del circuito local, capacidad técnica y un MVP que une los cuatro flujos"
           },
           {
             "title": "O · Oportunidades",
@@ -683,7 +683,7 @@ window.SMARTSERVICE_DECK = {
         "opening": "El diagnóstico separa lo interno de lo externo.",
         "cues": [
           "Fortalezas y debilidades son propias; oportunidades y amenazas provienen del entorno.",
-          "La primera etapa desarrollada es una fortaleza, pero el impacto aún debe validarse.",
+          "El MVP desarrollado con los cuatro flujos es una fortaleza, pero el impacto aún debe validarse.",
           "Ejemplo: depender de un municipio es debilidad; su recorte presupuestario es amenaza."
         ],
         "transition": "Lo importante es qué hacemos con ese diagnóstico.",
@@ -1188,7 +1188,7 @@ window.SMARTSERVICE_DECK = {
         ],
         "transition": "Gracias. Quedo a disposición para las preguntas sobre estos cinco puntos.",
         "question": "¿Cuál es el próximo paso?",
-        "answer": "Completar la aceptación del núcleo y ejecutar un piloto acotado con criterios de continuidad.",
+        "answer": "Validar el MVP completo en un piloto acotado con criterios de continuidad.",
         "caution": ""
       }
     },
