@@ -156,7 +156,7 @@ window.SMARTSERVICE_DECK = {
           "Cada traspaso conserva responsable e historial. Eso permite reconstruir qué pasó y qué falta.",
           "Presentar este esquema como el circuito comercial propuesto. La primera etapa está descrita como implementada para creación y rutas; el resto y la aceptación integral se explican al mostrar el estado actual."
         ],
-        "transition": "Ese circuito produce valor para varias personas, pero hay un comprador definido.",
+        "transition": "Para llevar ese circuito al municipio, partimos de una base desarrollada y de una validación pendiente.",
         "question": "¿El sistema garantiza que se repare la luminaria?",
         "answer": "La plataforma coordina información y registra acciones. El municipio aporta cuadrillas, vehículos, materiales y prioridades. El tiempo de asignación puede medirse por separado del tiempo físico de reparación.",
         "caution": ""
@@ -167,7 +167,7 @@ window.SMARTSERVICE_DECK = {
       "order": 4,
       "appendix": false,
       "section": "01 · Descripción general · 1.2",
-      "title": "Del desarrollo a la validación",
+      "title": "De la propuesta al servicio municipal",
       "subtitle": "",
       "kind": "status",
       "keywords": [
@@ -178,7 +178,7 @@ window.SMARTSERVICE_DECK = {
       "data": {
         "columns": [
           {
-            "title": "Implementado según tesis",
+            "title": "Base desarrollada",
             "items": [
               "Creación del reclamo",
               "Generación y asignación de rutas"
@@ -186,7 +186,7 @@ window.SMARTSERVICE_DECK = {
             "state": "built"
           },
           {
-            "title": "Especificado",
+            "title": "Alcance previsto",
             "items": [
               "Intervención y cierre",
               "Comunicación y seguimiento"
@@ -194,7 +194,7 @@ window.SMARTSERVICE_DECK = {
             "state": "planned"
           },
           {
-            "title": "Por validar",
+            "title": "Próximo paso comercial",
             "items": [
               "Circuito completo en uso",
               "Adopción y disposición a pagar"
@@ -202,7 +202,7 @@ window.SMARTSERVICE_DECK = {
             "state": "pending"
           }
         ],
-        "caption": "Sin ingresos recurrentes acreditados"
+        "caption": "Servicio en validación operativa y comercial"
       },
       "duration": 35,
       "source": {
@@ -211,17 +211,17 @@ window.SMARTSERVICE_DECK = {
           7
         ],
         "thesisPages": "16–23",
-        "note": "Estado declarado en la guía basada en la tesis del 1 de diciembre de 2026."
+        "note": "La aceptación municipal del circuito completo sigue pendiente."
       },
       "notes": {
-        "opening": "El proyecto tiene una primera etapa de desarrollo y un plan para convertirla en un servicio aceptado por un municipio.",
+        "opening": "La propuesta parte de una base desarrollada y necesita validar el servicio completo con un municipio.",
         "cues": [
           "Separar los tres estados: construir una función, documentar una evolución y lograr aceptación en uso real.",
           "La tesis describe como implementados la creación del reclamo y la generación y asignación de rutas.",
           "La intervención, el cierre y las comunicaciones están documentados en la segunda etapa. La aceptación municipal de los cuatro flujos permanece pendiente.",
-          "No hay ingresos recurrentes acreditados. Las cifras de clientes, cobros y retorno que mostré son proyecciones del modelo."
+          "No hay ingresos recurrentes acreditados. Las cifras de clientes, cobros y retorno del modelo son proyecciones."
         ],
-        "transition": "El siguiente paso es convertir esas validaciones pendientes en hitos verificables.",
+        "transition": "Veamos qué puede diferenciar esta propuesta para el municipio.",
         "question": "¿La solución ya funciona completa en un municipio?",
         "answer": "La guía no acredita aceptación municipal integral. Describe implementación inicial para creación y rutas y especificaciones para intervención y comunicación. El avance debe demostrarse con una versión y recorridos reproducibles antes de ampliar la operación.",
         "caution": ""
@@ -232,7 +232,7 @@ window.SMARTSERVICE_DECK = {
       "order": 5,
       "appendix": false,
       "section": "01 · Descripción general · 1.3–1.4",
-      "title": "Especialización que debe demostrar valor",
+      "title": "Una propuesta pensada para el municipio",
       "subtitle": "",
       "kind": "difference",
       "keywords": [
@@ -281,7 +281,7 @@ window.SMARTSERVICE_DECK = {
           "La ventaja se valida con tareas observadas, historial completo, horas de implementación y renovación.",
           "Factores de éxito: utilidad comprobable, adopción, calidad, implementación gradual y sostenibilidad."
         ],
-        "transition": "El piloto está diseñado para producir esa evidencia antes de ampliar la inversión.",
+        "transition": "Esta propuesta responde a una misión y a una oportunidad de negocio concretas.",
         "question": "¿Qué impide que un competidor copie la propuesta?",
         "answer": "La tesis no demuestra una barrera tecnológica exclusiva. El valor potencial está en la especialización municipal, el circuito integrado, la configuración y el acompañamiento. Se vuelve defendible cuando mejora adopción y continuidad a un costo sostenible.",
         "caution": ""
@@ -348,7 +348,7 @@ window.SMARTSERVICE_DECK = {
     {
       "id": "valor",
       "section": "01 · Descripción general · 1.8–1.9",
-      "title": "Valor para cada actor",
+      "title": "Valor y confianza para el municipio",
       "duration": 45,
       "kind": "cards",
       "subtitle": "",
@@ -405,7 +405,7 @@ window.SMARTSERVICE_DECK = {
     {
       "id": "insercion",
       "section": "01 · Descripción general · 1.10–1.12",
-      "title": "Foco, resultados y entrada",
+      "title": "Cómo llegar al municipio y sostener el servicio",
       "duration": 45,
       "kind": "cards",
       "subtitle": "",
@@ -523,7 +523,7 @@ window.SMARTSERVICE_DECK = {
     {
       "id": "competencia",
       "section": "02 · Análisis estratégico · 2.2",
-      "title": "Competimos por el circuito completo",
+      "title": "Competir por un servicio completo",
       "duration": 55,
       "kind": "cards",
       "subtitle": "",
@@ -651,19 +651,19 @@ window.SMARTSERVICE_DECK = {
       "data": {
         "items": [
           {
-            "title": "FO",
+            "title": "FO · Aprender en territorio",
             "detail": "Piloto local · evidencia"
           },
           {
-            "title": "DO",
+            "title": "DO · Construir confianza",
             "detail": "Entrevistas · referencias · presupuesto"
           },
           {
-            "title": "FA",
+            "title": "FA · Competir con evidencia",
             "detail": "Servicio verificable · costo total"
           },
           {
-            "title": "DA",
+            "title": "DA · Cuidar recursos",
             "detail": "Control de alcance · consumos · caja"
           }
         ],
@@ -747,7 +747,7 @@ window.SMARTSERVICE_DECK = {
           "La expansión requiere demostrar que el mismo núcleo puede configurarse y sostenerse en otra institución.",
           "Coordenadas producto–mercado: función (incidencias territoriales), tecnología (SaaS con mapas e IA) y comprador (gobierno local)."
         ],
-        "transition": "El antecedente local permite poner una escala concreta al problema operativo.",
+        "transition": "En cada municipio hay un comprador institucional y varios grupos de usuarios.",
         "question": "¿Cuál es el tamaño total de mercado?",
         "answer": "La guía delimita un segmento inicial, pero no ofrece un universo provincial depurado de compradores elegibles. El embudo comercial previsto permite organizar la entrada; no debe presentarse como cuota de mercado.",
         "caution": ""
@@ -809,7 +809,7 @@ window.SMARTSERVICE_DECK = {
           "La contratación puede involucrar a sistemas, compras, contaduría, asesoría jurídica y la autoridad competente. La propuesta debe responder a cada rol.",
           "Centro de compra: área iniciadora, usuarios, sistemas, compras, contaduría, jurídica y autoridad competente."
         ],
-        "transition": "Por eso el mercado de entrada se elige por capacidad de compra y de implementación.",
+        "transition": "El antecedente local ayuda a dimensionar el trabajo que estos actores necesitan coordinar.",
         "question": "¿Por qué no cobrar a los vecinos?",
         "answer": "La unidad de venta del modelo es el gobierno local. El organismo compra coordinación y trazabilidad para su operación; la ciudadanía utiliza los canales de atención y recibe el beneficio del servicio.",
         "caution": ""
@@ -843,7 +843,7 @@ window.SMARTSERVICE_DECK = {
           "label": "Otros rubros",
           "count": "2.651 ingresos"
         },
-        "caption": "Antecedente informado en la tesis; depuración pendiente"
+        "caption": "Registro municipal anterior; depuración pendiente"
       },
       "duration": 45,
       "source": {
@@ -862,7 +862,7 @@ window.SMARTSERVICE_DECK = {
           "La disposición a pagar, la adopción y la mejora atribuible a SmartService se investigan por separado.",
           "Otros rubros: poda 15,70%, obra pública 11,56%, zanjeo 6,68%. Los registros no son personas únicas ni demanda comercial."
         ],
-        "transition": "El diferencial debe demostrarse trabajando sobre ese circuito, frente a alternativas reales.",
+        "transition": "El plan de acción organiza los pasos para probar y llevar la propuesta al mercado.",
         "question": "¿Esos 5.763 ingresos son clientes de SmartService?",
         "answer": "Son registros administrativos informados de un sistema municipal anterior. No equivalen a personas únicas, reclamos depurados o clientes de SmartService. Sirven para dimensionar actividad y orientar el piloto. La verificación de duplicados, cobertura y constancia de origen sigue pendiente.",
         "caution": ""
@@ -1140,7 +1140,7 @@ window.SMARTSERVICE_DECK = {
           20
         ],
         "thesisPages": "23–28, 160–211",
-        "note": "Comparación según la revisión incluida en la tesis; sin actualización externa de ofertas."
+        "note": "Comparación de ofertas sin actualización externa posterior a la revisión."
       },
       "notes": {
         "opening": "La comparación parte de las alternativas que el municipio realmente tiene disponibles.",

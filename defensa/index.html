@@ -7,6 +7,11 @@
   <meta name="description" content="SmartService. Presentación del negocio y defensa de tesis de Santiago Nahuel Zavatti.">
   <meta name="robots" content="noindex, nofollow">
   <title>SmartService — Defensa · Parte 1</title>
+  <script>
+    if (location.pathname.endsWith('/defensa')) {
+      history.replaceState(history.state, '', `${location.pathname}/${location.search}${location.hash}`);
+    }
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23102e2c'/%3E%3Cpath d='M16 43V21h15v22h17V21' fill='none' stroke='%23c9f278' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <script src="content.js" defer></script>
