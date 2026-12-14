@@ -83,14 +83,7 @@
   }
 
   const themes = {1:'dark',3:'sage',6:'sage',9:'sage',12:'sage',14:'sage',16:'dark',18:'sage',21:'dark'};
-  const footnotes = {
-    ingresos:'Precios propuestos antes de IVA. Pesos constantes de septiembre de 2026.',
-    'trayectoria-operativa':'Proyección del caso central. Saldo operativo preliminar: no equivale a utilidad neta ni a caja.',
-    'retorno-y-recupero':'Pesos constantes de septiembre de 2026. Flujo del titular, sin condiciones de una inversión externa acordadas.',
-    'capital-necesario':'Pesos constantes de septiembre de 2026. El total incluye los ARS 15,30 M iniciales.',
-    piloto:'Metas propuestas. Dos meses de piloto sin facturación, sujetos a disponibilidad de casos.',
-    'sensibilidad-del-modelo':'Sensibilidad de la tesis. Pesos constantes de septiembre de 2026. Rebaja sin mejora de cobros.'
-  };
+  const footnotes = {};
   const root=document.getElementById('slides');
   const main=deck.slides.filter(slide=>!slide.appendix);
   const extras=deck.slides.filter(slide=>slide.appendix);

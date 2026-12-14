@@ -145,7 +145,7 @@ window.SMARTSERVICE_DECK = {
           6
         ],
         "thesisPages": "12–16 y 37",
-        "note": "Circuito propuesto; aceptación municipal integral pendiente."
+        "note": ""
       },
       "notes": {
         "opening": "La unidad de valor es un reclamo que conserva su identidad mientras cambian las personas que trabajan sobre él.",
@@ -211,7 +211,7 @@ window.SMARTSERVICE_DECK = {
           7
         ],
         "thesisPages": "16–23",
-        "note": "La aceptación municipal del circuito completo sigue pendiente."
+        "note": ""
       },
       "notes": {
         "opening": "La propuesta parte de una base desarrollada y necesita validar el servicio completo con un municipio.",
@@ -270,7 +270,7 @@ window.SMARTSERVICE_DECK = {
           8
         ],
         "thesisPages": "23–35",
-        "note": "Diferenciación propuesta, pendiente de comparación en uso real."
+        "note": ""
       },
       "notes": {
         "opening": "La apuesta es que la continuidad del circuito y el acompañamiento local hagan más fácil adoptar y sostener la herramienta.",
@@ -795,7 +795,7 @@ window.SMARTSERVICE_DECK = {
           21
         ],
         "thesisPages": "211–218",
-        "note": "Territorios de entrada propuestos, sin contratos acreditados."
+        "note": ""
       },
       "notes": {
         "opening": "La entrada está pensada para gobiernos locales cercanos que pueda conocer y acompañar con una estructura pequeña.",
@@ -910,7 +910,7 @@ window.SMARTSERVICE_DECK = {
           23
         ],
         "thesisPages": "235–248",
-        "note": "Agregado informado del sistema anterior; no representa ventas ni resultados de SmartService."
+        "note": ""
       },
       "notes": {
         "opening": "La tesis informa 5.763 ingresos en el sistema municipal de Funes durante un año, y más de la mitad corresponde a alumbrado.",
@@ -1039,7 +1039,7 @@ window.SMARTSERVICE_DECK = {
           26
         ],
         "thesisPages": "254–257",
-        "note": "Calendario relativo propuesto; continuidad sujeta a resultados y fondos."
+        "note": ""
       },
       "notes": {
         "opening": "La inversión se ordena en etapas que reducen una incertidumbre concreta antes de asumir más compromisos.",
@@ -1090,7 +1090,7 @@ window.SMARTSERVICE_DECK = {
           26
         ],
         "thesisPages": "254–257",
-        "note": "Metas y calendario propuestos; sin resultados obtenidos."
+        "note": ""
       },
       "notes": {
         "opening": "El primer objetivo es observar si el municipio usa el circuito y cuánto cuesta sostenerlo.",
@@ -1133,7 +1133,7 @@ window.SMARTSERVICE_DECK = {
       "source": {
         "guidePages": [25, 26],
         "thesisPages": "254–257",
-        "note": "Calendario propuesto. Desde julio de 2027, avanzar depende de los resultados, la financiación y la capacidad. Las altas no son contratos."
+        "note": ""
       },
       "notes": {
         "opening": "La decisión clave llega en junio de 2027: antes de ampliar el servicio, el municipio y el equipo tienen que saber si se usa y cuánto cuesta sostenerlo.",
@@ -1240,7 +1240,7 @@ window.SMARTSERVICE_DECK = {
           20
         ],
         "thesisPages": "23–28, 160–211",
-        "note": "Comparación de ofertas sin actualización externa posterior a la revisión."
+        "note": ""
       },
       "notes": {
         "opening": "La comparación parte de las alternativas que el municipio realmente tiene disponibles.",
