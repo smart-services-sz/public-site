@@ -1,0 +1,1225 @@
+window.SMARTSERVICE_DECK = {
+  "title": "SmartService",
+  "durationMinutes": 14,
+  "author": "Santiago Nahuel Zavatti",
+  "basis": "Guía de estudio, apertura y capítulos 1–5 (pp. 3–26), tesis actualizada el 1 de diciembre de 2026",
+  "slides": [
+    {
+      "id": "smartservice",
+      "order": 1,
+      "appendix": false,
+      "section": "Apertura · Resumen ejecutivo",
+      "title": "Del reclamo a la respuesta",
+      "subtitle": "",
+      "kind": "cover",
+      "keywords": [
+        "Gestión municipal",
+        "Trazabilidad",
+        "Servicio recurrente"
+      ],
+      "data": {
+        "brand": "SmartService",
+        "proposition": "Una plataforma para coordinar la atención y el trabajo municipal",
+        "author": "Santiago Nahuel Zavatti",
+        "credential": "Ingeniería en Sistemas Informáticos · UAI",
+        "date": "Defensa · Parte 1"
+      },
+      "duration": 25,
+      "source": {
+        "guidePages": [
+          3,
+          4,
+          5
+        ],
+        "thesisPages": "7–12",
+        "note": ""
+      },
+      "notes": {
+        "opening": "SmartService propone conectar el reclamo del vecino con el trabajo del municipio y una respuesta que pueda seguirse.",
+        "cues": [
+          "Abrir con una situación concreta: una luminaria apagada que todos conocen, pero cuyo estado nadie puede reconstruir con facilidad.",
+          "Presentar el negocio como un servicio que el municipio contrata para coordinar información, responsables y trabajo territorial.",
+          "Anticipar los cinco bloques: descripción general, análisis estratégico, FODA, segmentación y plan de acción."
+        ],
+        "transition": "El punto de partida es lo que ocurre después de recibir el mensaje.",
+        "question": "¿Qué vende exactamente SmartService?",
+        "answer": "Un servicio de software para gobiernos locales que integra creación del reclamo, rutas, intervención y comunicación. La oferta incluye puesta en marcha, mantenimiento y acompañamiento dentro de un alcance definido.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "el-problema",
+      "order": 2,
+      "appendix": false,
+      "section": "Apertura · La oportunidad",
+      "title": "Recibir no asegura resolver",
+      "subtitle": "",
+      "kind": "problem",
+      "keywords": [
+        "Canales dispersos",
+        "Traspasos",
+        "Sin seguimiento"
+      ],
+      "data": {
+        "channels": [
+          "WhatsApp",
+          "Planilla",
+          "Otra área",
+          "Cuadrilla"
+        ],
+        "question": "¿Quién lo tomó? ¿Qué pasó después?",
+        "consequences": [
+          "Retrabajo",
+          "Responsables difusos",
+          "Vecino sin respuesta"
+        ],
+        "example": "Una luminaria apagada"
+      },
+      "duration": 40,
+      "source": {
+        "guidePages": [
+          3,
+          4
+        ],
+        "thesisPages": "7–12",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El municipio puede tener canales digitales y aun así perder continuidad cuando el reclamo pasa de una persona a otra.",
+        "cues": [
+          "Contar el ejemplo: llega un mensaje por una luminaria, alguien lo copia, otra área lo deriva y el vecino vuelve a consultar.",
+          "El costo operativo aparece al reconstruir información, repetir tareas o no identificar al responsable de la siguiente acción.",
+          "Funes ya tiene un portal de reclamos. La oportunidad se ubica en la continuidad entre recepción, intervención y comunicación.",
+          "La reparación sigue dependiendo de personal, materiales y prioridades municipales. El sistema organiza el proceso."
+        ],
+        "transition": "La propuesta conserva el mismo caso a lo largo de ese recorrido.",
+        "question": "¿Alcanza con agregar un formulario o un chatbot?",
+        "answer": "Esos canales ayudan a recibir información. La propuesta de SmartService vincula esa recepción con responsables, planificación, intervención documentada y comunicación. La mejora debe probarse en el circuito completo.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "el-recorrido",
+      "order": 3,
+      "appendix": false,
+      "section": "01 · Descripción general · 1.1",
+      "title": "Un servicio municipal de punta a punta",
+      "subtitle": "",
+      "kind": "process",
+      "keywords": [
+        "Identificador único",
+        "Historial",
+        "Responsable",
+        "Evidencia"
+      ],
+      "data": {
+        "example": "Ejemplo: luminaria apagada",
+        "stages": [
+          {
+            "n": "01",
+            "title": "Crear",
+            "detail": "Ubicación y constancia"
+          },
+          {
+            "n": "02",
+            "title": "Planificar",
+            "detail": "Ruta y asignación"
+          },
+          {
+            "n": "03",
+            "title": "Intervenir",
+            "detail": "Evidencia y cierre"
+          },
+          {
+            "n": "04",
+            "title": "Comunicar",
+            "detail": "Estado y seguimiento"
+          }
+        ],
+        "spine": "B2G · SaaS · Alta + abono mensual",
+        "label": "Circuito propuesto"
+      },
+      "duration": 45,
+      "source": {
+        "guidePages": [
+          6
+        ],
+        "thesisPages": "12–16 y 37",
+        "note": "Circuito propuesto; aceptación municipal integral pendiente."
+      },
+      "notes": {
+        "opening": "La unidad de valor es un reclamo que conserva su identidad mientras cambian las personas que trabajan sobre él.",
+        "cues": [
+          "GovTech · B2G · SaaS: el municipio contrata, el vecino usa y el proveedor cobra implementación más suscripción.",
+          "Seguir el ejemplo de la luminaria: registrar ubicación y datos, asignar trabajo territorial, dejar evidencia y comunicar el estado.",
+          "La IA asiste interpretación y clasificación. Las decisiones y correcciones siguen bajo control humano.",
+          "Cada traspaso conserva responsable e historial. Eso permite reconstruir qué pasó y qué falta.",
+          "Presentar este esquema como el circuito comercial propuesto. La primera etapa está descrita como implementada para creación y rutas; el resto y la aceptación integral se explican al mostrar el estado actual."
+        ],
+        "transition": "Ese circuito produce valor para varias personas, pero hay un comprador definido.",
+        "question": "¿El sistema garantiza que se repare la luminaria?",
+        "answer": "La plataforma coordina información y registra acciones. El municipio aporta cuadrillas, vehículos, materiales y prioridades. El tiempo de asignación puede medirse por separado del tiempo físico de reparación.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "estado-actual",
+      "order": 4,
+      "appendix": false,
+      "section": "01 · Descripción general · 1.2",
+      "title": "Del desarrollo a la validación",
+      "subtitle": "",
+      "kind": "status",
+      "keywords": [
+        "Desarrollo inicial",
+        "Aceptación municipal",
+        "Precio por validar"
+      ],
+      "data": {
+        "columns": [
+          {
+            "title": "Implementado según tesis",
+            "items": [
+              "Creación del reclamo",
+              "Generación y asignación de rutas"
+            ],
+            "state": "built"
+          },
+          {
+            "title": "Especificado",
+            "items": [
+              "Intervención y cierre",
+              "Comunicación y seguimiento"
+            ],
+            "state": "planned"
+          },
+          {
+            "title": "Por validar",
+            "items": [
+              "Circuito completo en uso",
+              "Adopción y disposición a pagar"
+            ],
+            "state": "pending"
+          }
+        ],
+        "caption": "Sin ingresos recurrentes acreditados"
+      },
+      "duration": 35,
+      "source": {
+        "guidePages": [
+          6,
+          7
+        ],
+        "thesisPages": "16–23",
+        "note": "Estado declarado en la guía basada en la tesis del 1 de diciembre de 2026."
+      },
+      "notes": {
+        "opening": "El proyecto tiene una primera etapa de desarrollo y un plan para convertirla en un servicio aceptado por un municipio.",
+        "cues": [
+          "Separar los tres estados: construir una función, documentar una evolución y lograr aceptación en uso real.",
+          "La tesis describe como implementados la creación del reclamo y la generación y asignación de rutas.",
+          "La intervención, el cierre y las comunicaciones están documentados en la segunda etapa. La aceptación municipal de los cuatro flujos permanece pendiente.",
+          "No hay ingresos recurrentes acreditados. Las cifras de clientes, cobros y retorno que mostré son proyecciones del modelo."
+        ],
+        "transition": "El siguiente paso es convertir esas validaciones pendientes en hitos verificables.",
+        "question": "¿La solución ya funciona completa en un municipio?",
+        "answer": "La guía no acredita aceptación municipal integral. Describe implementación inicial para creación y rutas y especificaciones para intervención y comunicación. El avance debe demostrarse con una versión y recorridos reproducibles antes de ampliar la operación.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "por-que-elegirnos",
+      "order": 5,
+      "appendix": false,
+      "section": "01 · Descripción general · 1.3–1.4",
+      "title": "Especialización que debe demostrar valor",
+      "subtitle": "",
+      "kind": "difference",
+      "keywords": [
+        "Circuito completo",
+        "Configuración local",
+        "Acompañamiento",
+        "Costo de servir"
+      ],
+      "data": {
+        "lead": "La ventaja se demuestra en la operación",
+        "factors": [
+          {
+            "title": "Trazabilidad",
+            "detail": "Historial y responsables"
+          },
+          {
+            "title": "Territorio + IA",
+            "detail": "Rutas y asistencia revisable"
+          },
+          {
+            "title": "Adopción y confianza",
+            "detail": "Capacitación, seguridad, soporte"
+          },
+          {
+            "title": "Sostenibilidad",
+            "detail": "Implementación y precio controlados"
+          }
+        ],
+        "comparison": "Comparar tareas completas y costo total"
+      },
+      "duration": 45,
+      "source": {
+        "guidePages": [
+          7,
+          8
+        ],
+        "thesisPages": "23–35",
+        "note": "Diferenciación propuesta, pendiente de comparación en uso real."
+      },
+      "notes": {
+        "opening": "La apuesta es que la continuidad del circuito y el acompañamiento local hagan más fácil adoptar y sostener la herramienta.",
+        "cues": [
+          "Mencionar que Munify y MuniDigital ya ofrecen soluciones municipales. WhatsApp, IA o geolocalización no acreditan exclusividad.",
+          "La comparación comercial debe considerar cómo termina una tarea, cuánto cuesta adoptar el producto y qué soporte se recibe.",
+          "El conocimiento municipal del fundador es un punto de partida. Debe traducirse en configuraciones, documentación y experiencia reutilizable.",
+          "La ventaja se valida con tareas observadas, historial completo, horas de implementación y renovación.",
+          "Factores de éxito: utilidad comprobable, adopción, calidad, implementación gradual y sostenibilidad."
+        ],
+        "transition": "El piloto está diseñado para producir esa evidencia antes de ampliar la inversión.",
+        "question": "¿Qué impide que un competidor copie la propuesta?",
+        "answer": "La tesis no demuestra una barrera tecnológica exclusiva. El valor potencial está en la especialización municipal, el circuito integrado, la configuración y el acompañamiento. Se vuelve defendible cuando mejora adopción y continuidad a un costo sostenible.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "identidad",
+      "section": "01 · Descripción general · 1.5–1.7",
+      "title": "Una oportunidad con propósito",
+      "duration": 45,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "Misión",
+        "Visión",
+        "Oportunidad",
+        "Capacidades"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "Misión",
+            "detail": "Centralizar · optimizar · transparentar"
+          },
+          {
+            "title": "Visión",
+            "detail": "Referencia GovTech local"
+          },
+          {
+            "title": "Oportunidad",
+            "detail": "Fragmentación · demanda recurrente"
+          },
+          {
+            "title": "Capacidades",
+            "detail": "Software · experiencia municipal · configuración"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          8,
+          9
+        ],
+        "thesisPages": "35–54",
+        "note": ""
+      },
+      "notes": {
+        "opening": "La misión es mejorar la gestión de reclamos; la visión es convertirnos en una referencia para gobiernos locales.",
+        "cues": [
+          "Propósito: transformar demandas ciudadanas en información para decidir.",
+          "Oportunidad: municipios pequeños y medianos con capacidad técnica acotada.",
+          "Capacidades propias: desarrollo, conocimiento municipal, diseño por rol e integraciones.",
+          "Documentar y delegar para reducir dependencia del fundador."
+        ],
+        "transition": "Estas capacidades deben expresarse en valor para el comprador.",
+        "question": "¿Por qué empezar en Funes?",
+        "answer": "Permite aprender cerca del circuito real, no garantiza una contratación.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 6
+    },
+    {
+      "id": "valor",
+      "section": "01 · Descripción general · 1.8–1.9",
+      "title": "Valor para cada actor",
+      "duration": 45,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "Funcional",
+        "Imaginario",
+        "Económico",
+        "Valores"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "Funcional",
+            "detail": "Historial · rutas · soporte"
+          },
+          {
+            "title": "Imaginario",
+            "detail": "Orden · control · confianza"
+          },
+          {
+            "title": "Económico",
+            "detail": "Alta · abono · costo total"
+          },
+          {
+            "title": "Valores",
+            "detail": "Transparencia · seguridad · ética en IA"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          9,
+          10
+        ],
+        "thesisPages": "54–72",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El valor no está solamente en la plataforma, sino en lo que permite hacer y en la confianza que genera.",
+        "cues": [
+          "Operadores: derivar; cuadrillas: intervenir; autoridades: decidir; vecinos: seguir.",
+          "Levitt: básico = gestionar demanda; esperado = circuito y seguridad; aumentado = acompañamiento; potencial = nuevas integraciones y analítica.",
+          "Valores: orientación al ciudadano, simplicidad, calidad, adaptabilidad y mejora continua."
+        ],
+        "transition": "Para convertir valor en resultados, necesitamos una estrategia medible.",
+        "question": "¿Qué diferencia el producto aumentado del potencial?",
+        "answer": "El aumentado agrega acompañamiento y parametrización; el potencial reúne evoluciones futuras.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 7
+    },
+    {
+      "id": "insercion",
+      "section": "01 · Descripción general · 1.10–1.12",
+      "title": "Foco, resultados y entrada",
+      "duration": 45,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "Diferenciación enfocada",
+        "Resultados",
+        "Sostenibilidad",
+        "Inserción consultiva"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "Diferenciación enfocada",
+            "detail": "Núcleo común · modularidad · alianzas"
+          },
+          {
+            "title": "Resultados",
+            "detail": "Asignación · adopción · trazabilidad"
+          },
+          {
+            "title": "Sostenibilidad",
+            "detail": "Soporte · renovación · costo"
+          },
+          {
+            "title": "Inserción consultiva",
+            "detail": "Diagnóstico → demostración → piloto"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          10,
+          11,
+          12
+        ],
+        "thesisPages": "72–105",
+        "note": ""
+      },
+      "notes": {
+        "opening": "La estrategia es concentrar recursos y comprobar utilidad antes de expandir.",
+        "cues": [
+          "Iniciativas: verificar núcleo, piloto, indicadores, IA progresiva, precios, capacitación, seguridad y retroalimentación.",
+          "Medir tiempo de asignación, activación interna, calidad del registro y sostenibilidad.",
+          "Implementar mediante relevamiento, configuración, capacitación, prueba y puesta en marcha."
+        ],
+        "transition": "Veamos ahora las condiciones externas y competitivas.",
+        "question": "¿Cómo se demuestra adopción?",
+        "answer": "Usuarios que completan tareas de su rol sobre los habilitados, no solo cuentas creadas.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 8
+    },
+    {
+      "id": "contexto",
+      "section": "02 · Análisis estratégico · 2.1",
+      "title": "Un mercado con condiciones de entrada",
+      "duration": 50,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "Local",
+        "Económico",
+        "Institucional",
+        "Tecnológico"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "Local",
+            "detail": "Funes · Rosario · Santa Fe"
+          },
+          {
+            "title": "Económico",
+            "detail": "Inflación · dólar · cobranza"
+          },
+          {
+            "title": "Institucional",
+            "detail": "Presupuesto · compra pública · datos"
+          },
+          {
+            "title": "Tecnológico",
+            "detail": "Nube · mapas · IA · conectividad"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "thesisPages": "106–160",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El entorno ofrece una oportunidad, pero impone condiciones que no controlamos.",
+        "cues": [
+          "Cercanía reduce esfuerzo de implementación; cada localidad requiere diagnóstico.",
+          "Ingresos en pesos, costos externos y demoras: cuidar precio y caja.",
+          "Distinguir interés de un funcionario de autorización, procedimiento y pago.",
+          "Escenario meta: piloto aceptado, medido y replicable; GovTech tiene barreras de confianza y adopción."
+        ],
+        "transition": "No competimos en un mercado vacío.",
+        "question": "¿Digitalización equivale a demanda?",
+        "answer": "No, hace falta necesidad prioritaria, presupuesto, contratación y adopción.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 9
+    },
+    {
+      "id": "competencia",
+      "section": "02 · Análisis estratégico · 2.2",
+      "title": "Competimos por el circuito completo",
+      "duration": 55,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "Competidores",
+        "Sustitutos",
+        "Cadena de valor",
+        "Factores críticos"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "Competidores",
+            "detail": "Munify · MuniDigital"
+          },
+          {
+            "title": "Sustitutos",
+            "detail": "Portales propios · planillas · software a medida"
+          },
+          {
+            "title": "Cadena de valor",
+            "detail": "Relevar → configurar → capacitar → sostener"
+          },
+          {
+            "title": "Factores críticos",
+            "detail": "Adopción · confianza · costo · reputación"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          16,
+          17,
+          18
+        ],
+        "thesisPages": "160–198",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El municipio puede elegir una plataforma, construirla o mantener sus herramientas actuales.",
+        "cues": [
+          "Munify también comunica WhatsApp, IA y geolocalización; no son exclusivos. No hay tarifas homogéneas para afirmar menor precio.",
+          "Cadena municipal: recibir, clasificar, asignar, intervenir, registrar y comunicar.",
+          "Fortalezas: conocimiento y capacidad técnica; debilidades: poca trayectoria, recursos y dependencia del fundador.",
+          "Comparar resultado, adopción, soporte y costo total en tareas equivalentes."
+        ],
+        "transition": "El FODA transforma estas observaciones en decisiones.",
+        "question": "¿Cuál es la ventaja defendible?",
+        "answer": "Especialización y continuidad con implementación repetible, si se comprueba en uso real.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 10
+    },
+    {
+      "id": "foda",
+      "section": "03 · Análisis FODA · 3.1",
+      "title": "El punto de partida estratégico",
+      "duration": 40,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "F · Fortalezas",
+        "O · Oportunidades",
+        "D · Debilidades",
+        "A · Amenazas"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "F · Fortalezas",
+            "detail": "Conocimiento local · tecnología · integración"
+          },
+          {
+            "title": "O · Oportunidades",
+            "detail": "Modernización · trazabilidad · demanda"
+          },
+          {
+            "title": "D · Debilidades",
+            "detail": "Trayectoria · recursos · dependencia"
+          },
+          {
+            "title": "A · Amenazas",
+            "detail": "Presupuesto · competencia · inflación"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          19
+        ],
+        "thesisPages": "198–200",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El diagnóstico separa lo interno de lo externo.",
+        "cues": [
+          "Fortalezas y debilidades son propias; oportunidades y amenazas provienen del entorno.",
+          "La primera etapa desarrollada es una fortaleza, pero el impacto aún debe validarse.",
+          "Ejemplo: depender de un municipio es debilidad; su recorte presupuestario es amenaza."
+        ],
+        "transition": "Lo importante es qué hacemos con ese diagnóstico.",
+        "question": "¿Qué diferencia una debilidad de una amenaza?",
+        "answer": "La debilidad es interna; la amenaza es externa.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 11
+    },
+    {
+      "id": "cruces",
+      "section": "03 · Análisis FODA · 3.2–3.3",
+      "title": "Del diagnóstico a las decisiones",
+      "duration": 40,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "FO",
+        "DO",
+        "FA",
+        "DA"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "FO",
+            "detail": "Piloto local · evidencia"
+          },
+          {
+            "title": "DO",
+            "detail": "Entrevistas · referencias · presupuesto"
+          },
+          {
+            "title": "FA",
+            "detail": "Servicio verificable · costo total"
+          },
+          {
+            "title": "DA",
+            "detail": "Control de alcance · consumos · caja"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          19,
+          20
+        ],
+        "thesisPages": "200–211",
+        "note": ""
+      },
+      "notes": {
+        "opening": "La prioridad es aprovechar fortalezas para validar, mientras se contienen los riesgos.",
+        "cues": [
+          "FO y DA comienzan juntos: producir evidencia y controlar recursos.",
+          "DO construye cartera calificada; FA usa lo aprendido para competir.",
+          "Industria atractiva por recurrencia y reutilización, condicionada a contratación, adopción y cobranza."
+        ],
+        "transition": "Con esta estrategia podemos delimitar el mercado inicial.",
+        "question": "¿Cuándo expandir?",
+        "answer": "Cuando haya uso, resultados, contribución y soporte suficientes.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 12
+    },
+    {
+      "id": "donde-empezar",
+      "order": 13,
+      "appendix": false,
+      "section": "04 · Segmentación · 4.1",
+      "title": "Un mercado inicial bien delimitado",
+      "subtitle": "",
+      "kind": "market",
+      "keywords": [
+        "Funes",
+        "Área de Rosario",
+        "Santa Fe",
+        "Réplica controlada"
+      ],
+      "data": {
+        "focus": "Municipios pequeños y medianos",
+        "territory": "Santa Fe",
+        "steps": [
+          {
+            "title": "Funes",
+            "detail": "Entorno inicial de validación"
+          },
+          {
+            "title": "Área de Rosario",
+            "detail": "Próximos organismos por relevar"
+          },
+          {
+            "title": "Otros municipios",
+            "detail": "Expansión según evidencia"
+          }
+        ],
+        "qualifiers": [
+          "Necesidad concreta",
+          "Referente disponible",
+          "Presupuesto",
+          "Compra viable"
+        ]
+      },
+      "duration": 40,
+      "source": {
+        "guidePages": [
+          21
+        ],
+        "thesisPages": "211–218",
+        "note": "Territorios de entrada propuestos, sin contratos acreditados."
+      },
+      "notes": {
+        "opening": "La entrada está pensada para gobiernos locales cercanos que pueda conocer y acompañar con una estructura pequeña.",
+        "cues": [
+          "Explicar que la proximidad reduce el esfuerzo de relevamiento, visitas, capacitación y corrección de problemas.",
+          "El tamaño del municipio no depende solo de habitantes: importan áreas, volumen, integraciones, usuarios y presupuesto.",
+          "Funes aporta conocimiento del circuito. Roldán, Pérez y Granadero Baigorria son candidatos a investigar, sin interés comercial confirmado.",
+          "La expansión requiere demostrar que el mismo núcleo puede configurarse y sostenerse en otra institución.",
+          "Coordenadas producto–mercado: función (incidencias territoriales), tecnología (SaaS con mapas e IA) y comprador (gobierno local)."
+        ],
+        "transition": "El antecedente local permite poner una escala concreta al problema operativo.",
+        "question": "¿Cuál es el tamaño total de mercado?",
+        "answer": "La guía delimita un segmento inicial, pero no ofrece un universo provincial depurado de compradores elegibles. El embudo comercial previsto permite organizar la entrada; no debe presentarse como cuota de mercado.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "quien-compra",
+      "order": 14,
+      "appendix": false,
+      "section": "04 · Segmentación · 4.2–4.3",
+      "title": "Un comprador, múltiples usuarios",
+      "subtitle": "",
+      "kind": "roles",
+      "keywords": [
+        "Comprador institucional",
+        "Usuarios por rol",
+        "Beneficio ciudadano"
+      ],
+      "data": {
+        "buyer": {
+          "title": "Municipio",
+          "detail": "Contrata y paga"
+        },
+        "users": [
+          {
+            "title": "Atención",
+            "detail": "Registra y deriva"
+          },
+          {
+            "title": "Cuadrillas",
+            "detail": "Intervienen"
+          },
+          {
+            "title": "Autoridades",
+            "detail": "Deciden con información"
+          },
+          {
+            "title": "Vecinos",
+            "detail": "Reclaman y consultan"
+          }
+        ]
+      },
+      "duration": 45,
+      "source": {
+        "guidePages": [
+          21,
+          22,
+          23
+        ],
+        "thesisPages": "218–235 y 247–248",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El cliente económico es el municipio, mientras que la plataforma debe funcionar para quienes atienden, deciden, intervienen y reclaman.",
+        "cues": [
+          "Explicar que una institución puede reunir miles de registros, pero sigue representando un solo contrato.",
+          "Atención necesita clasificar y derivar; las cuadrillas necesitan ubicación y evidencia; las autoridades necesitan pendientes y resultados.",
+          "El vecino usa el canal y recibe seguimiento. También puede beneficiarse alguien que nunca abrió un reclamo.",
+          "La contratación puede involucrar a sistemas, compras, contaduría, asesoría jurídica y la autoridad competente. La propuesta debe responder a cada rol.",
+          "Centro de compra: área iniciadora, usuarios, sistemas, compras, contaduría, jurídica y autoridad competente."
+        ],
+        "transition": "Por eso el mercado de entrada se elige por capacidad de compra y de implementación.",
+        "question": "¿Por qué no cobrar a los vecinos?",
+        "answer": "La unidad de venta del modelo es el gobierno local. El organismo compra coordinación y trazabilidad para su operación; la ciudadanía utiliza los canales de atención y recibe el beneficio del servicio.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "evidencia-local",
+      "order": 15,
+      "appendix": false,
+      "section": "04 · Segmentación · 4.4",
+      "title": "Funes: evidencia de actividad real",
+      "subtitle": "",
+      "kind": "evidence",
+      "keywords": [
+        "Demanda recurrente",
+        "Alumbrado",
+        "Foco del piloto"
+      ],
+      "data": {
+        "headlineValue": "5.763",
+        "headlineLabel": "ingresos registrados",
+        "period": "18 jun 2025 – 18 jun 2026",
+        "place": "Sistema municipal anterior de Funes",
+        "highlight": {
+          "value": "54%",
+          "label": "Alumbrado público",
+          "count": "3.112 ingresos"
+        },
+        "other": {
+          "value": "46%",
+          "label": "Otros rubros",
+          "count": "2.651 ingresos"
+        },
+        "caption": "Antecedente informado en la tesis; depuración pendiente"
+      },
+      "duration": 45,
+      "source": {
+        "guidePages": [
+          23
+        ],
+        "thesisPages": "235–248",
+        "note": "Agregado informado del sistema anterior; no representa ventas ni resultados de SmartService."
+      },
+      "notes": {
+        "opening": "La tesis informa 5.763 ingresos en el sistema municipal de Funes durante un año, y más de la mitad corresponde a alumbrado.",
+        "cues": [
+          "Dar solo las dos cifras que orientan la decisión: 5.763 ingresos y 54% en alumbrado.",
+          "Explicar por qué ese peso permite elegir un circuito observable para el piloto y el área que probablemente requiera más acompañamiento.",
+          "Precisar que el dato pertenece a un sistema anterior, a un canal y a un período. La guía informa un agregado y no inspecciona registros individuales.",
+          "La disposición a pagar, la adopción y la mejora atribuible a SmartService se investigan por separado.",
+          "Otros rubros: poda 15,70%, obra pública 11,56%, zanjeo 6,68%. Los registros no son personas únicas ni demanda comercial."
+        ],
+        "transition": "El diferencial debe demostrarse trabajando sobre ese circuito, frente a alternativas reales.",
+        "question": "¿Esos 5.763 ingresos son clientes de SmartService?",
+        "answer": "Son registros administrativos informados de un sistema municipal anterior. No equivalen a personas únicas, reclamos depurados o clientes de SmartService. Sirven para dimensionar actividad y orientar el piloto. La verificación de duplicados, cobertura y constancia de origen sigue pendiente.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "programas",
+      "section": "05 · Plan de acción · 5.1",
+      "title": "Seis programas para pasar a la acción",
+      "duration": 45,
+      "kind": "cards",
+      "subtitle": "",
+      "keywords": [
+        "01 · Consolidar MVP",
+        "02 · Implementar piloto",
+        "03 · Medir y validar",
+        "04 · Ajustar versión comercial",
+        "05 · Comercializar",
+        "06 · Sostener"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "01 · Consolidar MVP",
+            "detail": "Cuatro flujos · aceptación"
+          },
+          {
+            "title": "02 · Implementar piloto",
+            "detail": "Alcance · capacitación"
+          },
+          {
+            "title": "03 · Medir y validar",
+            "detail": "Uso · resultados · esfuerzo"
+          },
+          {
+            "title": "04 · Ajustar versión comercial",
+            "detail": "Manuales · contrato · precio"
+          },
+          {
+            "title": "05 · Comercializar",
+            "detail": "Diagnóstico · demostración"
+          },
+          {
+            "title": "06 · Sostener",
+            "detail": "Costos · abonos · equilibrio"
+          }
+        ],
+        "bottom": ""
+      },
+      "source": {
+        "guidePages": [
+          24
+        ],
+        "thesisPages": "248–254",
+        "note": ""
+      },
+      "notes": {
+        "opening": "La estrategia se convierte en seis programas encadenados.",
+        "cues": [
+          "Verificar el núcleo y respaldo; implementar en una localidad accesible.",
+          "Medir resultados y costos; corregir antes de replicar.",
+          "Preparar versión comercial, iniciar propuestas y controlar la sostenibilidad recurrente."
+        ],
+        "transition": "El calendario define cuándo y con qué recursos.",
+        "question": "¿El piloto garantiza una venta?",
+        "answer": "No, aporta evidencia; la contratación necesita presupuesto y procedimiento.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 16
+    },
+    {
+      "id": "proximos-hitos",
+      "order": 17,
+      "appendix": false,
+      "section": "05 · Plan de acción · 5.2",
+      "title": "Seis meses para decidir la continuidad",
+      "subtitle": "",
+      "kind": "milestones",
+      "keywords": [
+        "Aceptar el núcleo",
+        "Observar el uso",
+        "Validar la compra",
+        "Repetir la prestación"
+      ],
+      "data": {
+        "steps": [
+          {
+            "title": "Preparación",
+            "when": "Meses 1–4",
+            "detail": "180 h · pruebas y documentación"
+          },
+          {
+            "title": "Piloto",
+            "when": "Meses 5–6",
+            "detail": "Un municipio · uso y costos"
+          },
+          {
+            "title": "Conversión",
+            "when": "Meses 7–12",
+            "detail": "Altas secuenciales condicionadas"
+          },
+          {
+            "title": "Expansión y revisión",
+            "when": "Meses 13–24",
+            "detail": "Equilibrio · costos · renovaciones"
+          }
+        ],
+        "gate": "USD 10.000 iniciales previstos · refuerzo desde mes 6"
+      },
+      "duration": 45,
+      "source": {
+        "guidePages": [
+          25,
+          26
+        ],
+        "thesisPages": "254–257",
+        "note": "Calendario relativo propuesto; continuidad sujeta a resultados y fondos."
+      },
+      "notes": {
+        "opening": "La inversión se ordena en etapas que reducen una incertidumbre concreta antes de asumir más compromisos.",
+        "cues": [
+          "Mes 1: verificar versión. Meses 1–4: 180 h de preparación y 5 h comerciales mensuales.",
+          "Meses 5–6: piloto con fundador y colaborador parcial; informe de uso, costo y continuidad.",
+          "USD 10.000 es presupuesto inicial supuesto, no financiación completa; refuerzo desde mes 6.",
+          "Desde mes 7: contratación condicionada; meses 13–18 expansión; 19–24 revisión de equilibrio y renovación."
+        ],
+        "transition": "El piloto necesita criterios concretos de medición.",
+        "question": "¿Qué harías si el piloto no convierte?",
+        "answer": "Al mes 6, sin contratación ni oportunidad documentada con presupuesto y procedimiento, el plan indica revisar oferta y gasto. La continuidad requiere evidencia y financiación. Una extensión del piloto necesita acuerdo, presupuesto y capacidad.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "piloto",
+      "order": 18,
+      "appendix": false,
+      "section": "05 · Plan de acción · 5.2",
+      "title": "Medir antes de crecer",
+      "subtitle": "",
+      "kind": "pilot",
+      "keywords": [
+        "Uso real",
+        "Asignación",
+        "Trazabilidad",
+        "Costo por municipio"
+      ],
+      "data": {
+        "duration": "2 meses",
+        "sample": "Hasta 300 reclamos válidos",
+        "scope": "Un municipio, circuito completo",
+        "metrics": [
+          "Uso por rol",
+          "Tiempo de asignación",
+          "Registros completos",
+          "Horas de soporte"
+        ],
+        "decision": "Continuar, ajustar o detener",
+        "phase": "Propuesto para los meses 5 y 6"
+      },
+      "duration": 45,
+      "source": {
+        "guidePages": [
+          25,
+          26
+        ],
+        "thesisPages": "254–257",
+        "note": "Metas y calendario propuestos; sin resultados obtenidos."
+      },
+      "notes": {
+        "opening": "El primer objetivo es observar si el municipio usa el circuito y cuánto cuesta sostenerlo.",
+        "cues": [
+          "Presentar cuatro meses de preparación seguidos de dos meses de piloto. El plan aún no garantiza una fecha de lanzamiento.",
+          "Observar hasta 300 reclamos válidos si el volumen lo permite y capacitar a 10–25 usuarios según la dotación. La muestra efectiva debe informarse.",
+          "Medir tareas por rol, calidad del registro, mediana y percentil 90 de asignación, entrega de notificaciones y esfuerzo de soporte.",
+          "Comparar categorías y períodos equivalentes, registrando cambios de personal o demanda. Mejorar asignación no garantiza el mismo cambio en reparación.",
+          "Al cierre se evalúan resultados, condiciones de compra, precio, capacidad y financiación. El piloto de la proyección no genera cobros.",
+          "Al mes 6, si no hay contratación ni oportunidad documentada con presupuesto y procedimiento, revisar oferta y gasto."
+        ],
+        "transition": "Cerrar con las condiciones para continuar.",
+        "question": "¿Por qué el piloto tiene hasta 300 casos?",
+        "answer": "Es una meta operativa para observar dos meses de uso si el volumen lo permite, no una garantía de representatividad estadística. Si hay menos casos, se informa la muestra y se limita la conclusión. Extender la prueba requiere acuerdo y presupuesto.",
+        "caution": "El piloto propuesto de los meses 5 y 6 no tiene cobros. La posterior contratación no está asegurada."
+      }
+    },
+    {
+      "id": "cierre",
+      "order": 19,
+      "appendix": false,
+      "section": "Cierre · Primera parte",
+      "title": "De la oportunidad a una prueba real",
+      "subtitle": "",
+      "kind": "closing",
+      "keywords": [
+        "Problema recurrente",
+        "Ingreso recurrente",
+        "Validación por etapas"
+      ],
+      "data": {
+        "statement": "SmartService",
+        "promise": "Del reclamo a una intervención que pueda seguirse",
+        "pillars": [
+          "Conocimiento del problema",
+          "Servicio configurable",
+          "Crecimiento con evidencia"
+        ],
+        "closing": "La próxima decisión: validar el servicio y su precio"
+      },
+      "duration": 25,
+      "source": {
+        "guidePages": [
+          26
+        ],
+        "thesisPages": "254–257",
+        "note": ""
+      },
+      "notes": {
+        "opening": "SmartService propone una forma de dar continuidad al reclamo municipal.",
+        "cues": [
+          "El problema existe y la experiencia local permite probarlo.",
+          "La especialización debe traducirse en adopción y resultados.",
+          "El plan de acción busca evidencia, oportunidad de compra y financiación antes de crecer."
+        ],
+        "transition": "Gracias. Quedo a disposición para las preguntas sobre estos cinco puntos.",
+        "question": "¿Cuál es el próximo paso?",
+        "answer": "Completar la aceptación del núcleo y ejecutar un piloto acotado con criterios de continuidad.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "competencia-y-estrategia",
+      "order": 101,
+      "appendix": true,
+      "section": "Para las preguntas",
+      "title": "Competir frente a alternativas reales",
+      "subtitle": "",
+      "kind": "appendix",
+      "keywords": [
+        "Munify",
+        "MuniDigital",
+        "Sistemas propios",
+        "Herramientas informales"
+      ],
+      "data": {
+        "layout": "comparison",
+        "columns": [
+          {
+            "title": "Qué comparar",
+            "items": [
+              "Tarea completa",
+              "Adopción",
+              "Soporte",
+              "Costo total"
+            ]
+          },
+          {
+            "title": "Qué construir",
+            "items": [
+              "Evidencia de uso",
+              "Configuración reutilizable",
+              "Documentación",
+              "Control de alcance"
+            ]
+          }
+        ],
+        "bottom": "La IA y WhatsApp también aparecen en otras ofertas"
+      },
+      "duration": 0,
+      "source": {
+        "guidePages": [
+          7,
+          16,
+          17,
+          19,
+          20
+        ],
+        "thesisPages": "23–28, 160–211",
+        "note": "Comparación según la revisión incluida en la tesis; sin actualización externa de ofertas."
+      },
+      "notes": {
+        "opening": "La comparación parte de las alternativas que el municipio realmente tiene disponibles.",
+        "cues": [
+          "La guía identifica Munify y MuniDigital, desarrollos propios, consultoras y herramientas informales.",
+          "Funes ya dispone de un portal. La propuesta debe explicar qué mejora, integra o complementa.",
+          "No hay tarifas homogéneas que permitan afirmar que SmartService es más barato.",
+          "El FODA se traduce en decisiones: usar cercanía para medir, controlar personalización y caja, documentar la referencia y comparar tareas completas."
+        ],
+        "transition": "La decisión comercial se sostiene con evidencia de la prestación.",
+        "question": "¿Cuál es la principal debilidad?",
+        "answer": "La falta de trayectoria comercial, la concentración inicial y la dependencia del fundador. La respuesta prevista es validar de forma documentada, delegar, acotar personalización y financiar capacidad antes de sumar compromisos.",
+        "caution": ""
+      }
+    },
+    {
+      "id": "indicadores-del-piloto",
+      "order": 102,
+      "appendix": true,
+      "section": "Para las preguntas",
+      "title": "Medir el uso y el costo real",
+      "subtitle": "",
+      "kind": "appendix",
+      "keywords": [
+        "Adopción",
+        "Registro",
+        "Asignación",
+        "Comunicación"
+      ],
+      "data": {
+        "layout": "metrics",
+        "metrics": [
+          {
+            "title": "Adopción",
+            "detail": "Usuarios con tarea / habilitados"
+          },
+          {
+            "title": "Calidad",
+            "detail": "Registros completos / válidos"
+          },
+          {
+            "title": "Asignación",
+            "detail": "Mediana y percentil 90"
+          },
+          {
+            "title": "Comunicación",
+            "detail": "Entregadas / intentos elegibles"
+          },
+          {
+            "title": "Sostenibilidad",
+            "detail": "Horas, consumos y días de cobro"
+          }
+        ],
+        "bottom": "Períodos y categorías comparables; límites explícitos"
+      },
+      "duration": 0,
+      "source": {
+        "guidePages": [
+          11,
+          25,
+          26
+        ],
+        "thesisPages": "82–97, 254–257",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El piloto debe mostrar qué cambió, cómo se midió y cuánto esfuerzo demandó.",
+        "cues": [
+          "Adopción: usuarios que completan una tarea de su rol sobre los habilitados para ese rol en un período.",
+          "Calidad: reclamos válidos con categoría, ubicación y responsable sobre todos los válidos.",
+          "Asignación: desde registro válido hasta asignación, con mediana y percentil 90.",
+          "Comunicación: entrega efectiva al destinatario sobre intentos elegibles, separando fallas externas.",
+          "Sostenibilidad: horas de soporte, consumos y cobros. Si cambian dotación, volumen o categorías, hay límites para atribuir la mejora al software."
+        ],
+        "transition": "Estos indicadores alimentan la decisión de continuar, ajustar o replicar.",
+        "question": "¿Menos tiempo de asignación implica ahorro financiero?",
+        "answer": "Puede liberar tiempo para otras tareas. El ahorro financiero requiere demostrar que se reduce un gasto efectivo o se evita un costo documentado. La reparación también depende de recursos municipales.",
+        "caution": ""
+      }
+    }
+  ]
+};

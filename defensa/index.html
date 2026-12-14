@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e2c">
+  <meta name="description" content="SmartService. Presentación del negocio y defensa de tesis de Santiago Nahuel Zavatti.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SmartService — Defensa · Parte 1</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23102e2c'/%3E%3Cpath d='M16 43V21h15v22h17V21' fill='none' stroke='%23c9f278' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="render.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#stage-area">Ir a la diapositiva</a>
+  <header class="app-header">
+    <a class="app-brand" href="#/smartservice" aria-label="SmartService, inicio">
+      <img src="assets/logo.webp" alt="SmartService">
+    </a>
+    <span class="header-caption">Defensa · Parte 1 · Puntos 1–5</span>
+    <nav class="header-actions" aria-label="Herramientas de presentación">
+      <button id="notes-toggle" class="tool-button" type="button" title="Ver guion en esta pantalla (N)" aria-controls="speaker-notes" aria-expanded="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Guion</span><kbd>N</kbd>
+      </button>
+      <button id="presenter-toggle" class="tool-button" type="button" title="Abrir vista del expositor (P)">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v12H3zM8 21l4-5 4 5M8 9h8"/></svg><span>Expositor</span>
+      </button>
+      <button id="overview-toggle" class="icon-button" type="button" title="Índice y preguntas (O)" aria-label="Abrir índice y preguntas" aria-controls="overview-dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+      </button>
+      <button id="fullscreen-toggle" class="icon-button" type="button" title="Pantalla completa (F)" aria-label="Alternar pantalla completa">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg>
+      </button>
+      <button id="help-toggle" class="icon-button help-button" type="button" title="Ayuda (?)" aria-label="Ver atajos y ayuda"><span>?</span></button>
+    </nav>
+  </header>
+
+  <div class="workspace">
+    <main id="stage-area" class="stage-area" tabindex="-1" aria-label="Presentación SmartService">
+      <div id="stage-frame" class="stage-frame">
+        <div id="slides" class="slides" aria-live="off"></div>
+      </div>
+      <div class="presenter-next"><span>A continuación</span><strong id="presenter-next-title"></strong></div>
+    </main>
+    <aside id="speaker-notes" class="speaker-notes" aria-label="Guion del expositor" hidden>
+      <div class="notes-header"><div><span class="eyebrow">Solo para vos</span><h2>Guion del expositor</h2></div><button id="notes-close" class="icon-button" type="button" aria-label="Cerrar guion">×</button></div>
+      <div id="presenter-timing" class="presenter-timing"></div>
+      <div id="notes-content" class="notes-content"></div>
+      <div class="notes-footer">Proyectá la ventana de presentación y conservá el guion en tu monitor.</div>
+    </aside>
+  </div>
+
+  <footer class="app-footer">
+    <div class="progress-track" role="progressbar" aria-label="Progreso de la presentación" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill" class="progress-fill"></div></div>
+    <div class="footer-left"><span id="counter" class="counter">01 / 19</span><span class="footer-separator"></span><span id="current-section" class="current-section">Apertura</span></div>
+    <div class="footer-center"><button id="timer-toggle" class="timer-button" type="button" title="Iniciar o pausar el cronómetro" aria-label="Iniciar cronómetro"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6M12 5V2M12 9v4l2 2"/></svg><span id="timer-readout">00:00</span><span class="timer-target">/ 14 min</span></button><button id="timer-reset" class="timer-reset" type="button" title="Reiniciar cronómetro">Reiniciar</button></div>
+    <div class="footer-right"><span class="keyboard-hint"><kbd>←</kbd><kbd>→</kbd> para avanzar</span><button id="previous" class="nav-button" type="button" aria-label="Diapositiva anterior"><span data-label class="sr-only">Anterior</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button><button id="next" class="nav-button nav-next" type="button" aria-label="Diapositiva siguiente"><span data-label>Siguiente</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button></div>
+  </footer>
+
+  <dialog id="overview-dialog" class="overview-dialog" aria-labelledby="overview-title">
+    <div class="dialog-header"><div><span class="eyebrow">Recorrido y material de apoyo</span><h2 id="overview-title">Elegí una diapositiva</h2></div><button id="overview-close" class="icon-button" type="button" aria-label="Cerrar índice">×</button></div>
+    <label class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="overview-search" type="search" autocomplete="off" placeholder="Buscar por tema, palabra clave o pregunta…" aria-label="Buscar diapositiva"></label>
+    <div id="overview-list" class="overview-list"></div>
+  </dialog>
+
+  <dialog id="help-dialog" class="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-header"><div><span class="eyebrow">Presentación interactiva</span><h2 id="help-title">Lista para exponer</h2></div><button id="help-close" class="icon-button" type="button" aria-label="Cerrar ayuda">×</button></div>
+    <p>El recorrido principal está pensado para 10–15 minutos. En el índice tenés dos diapositivas adicionales para las preguntas del jurado.</p>
+    <div class="shortcut-grid"><span>Avanzar / retroceder</span><span><kbd>→</kbd> <kbd>←</kbd> o <kbd>Espacio</kbd></span><span>Primera / última diapositiva</span><span><kbd>Inicio</kbd> <kbd>Fin</kbd></span><span>Pantalla completa</span><kbd>F</kbd><span>Guion en esta pantalla</span><kbd>N</kbd><span>Ventana del expositor</span><kbd>P</kbd><span>Índice y preguntas</span><kbd>O</kbd><span>Pantalla negra / volver</span><kbd>B</kbd><span>Cerrar panel o diálogo</span><kbd>Esc</kbd></div>
+    <div class="help-callout"><strong>Para presentar con dos pantallas</strong><p>Abrí <b>Expositor</b> y dejá esa ventana en tu monitor. Proyectá únicamente la presentación. Las notas no se abren por defecto en la ventana proyectada.</p></div>
+    <p class="help-footnote">En el teléfono también podés deslizar la diapositiva. El cronómetro empieza cuando lo activás. Imprimir desde el navegador genera una diapositiva por página, incluido el apéndice.</p>
+  </dialog>
+  <div id="blackout" class="blackout" hidden aria-label="Pantalla negra. Presioná B o Escape para volver."><span>Presioná B o Esc para volver</span></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="slide-announcement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <noscript><div class="noscript">Activá JavaScript para usar la presentación y sus notas.</div></noscript>
+</body>
+</html>
