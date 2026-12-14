@@ -83,17 +83,13 @@
   }
 
   const themes = {1:'dark',3:'sage',6:'sage',9:'sage',12:'sage',15:'dark',17:'sage',20:'dark'};
-  const footnotes = {};
   const root=document.getElementById('slides');
   const main=deck.slides.filter(slide=>!slide.appendix);
   const extras=deck.slides.filter(slide=>slide.appendix);
   root.innerHTML=[...deck.slides].sort((a,b)=>a.order-b.order).map(slide=>{
     const count=slide.appendix?extras.indexOf(slide)+1:main.indexOf(slide)+1;
-    const pages=(slide.source?.guidePages||[]).join(', ');
-    const qualifier=footnotes[slide.id] || slide.source?.note || '';
-    const source=pages?`Guía de estudio · pp. ${pages}`:'';
     const heading=slide.kind==='cover'?'':`<h2>${escape(slide.title)}</h2>${slide.subtitle?`<p class="slide-subtitle">${escape(slide.subtitle)}</p>`:''}`;
-    return `<section class="slide kind-${slide.kind} ${themes[slide.order]||''}${slide.appendix?' is-appendix':''}" id="slide-${escape(slide.id)}" data-slide-id="${escape(slide.id)}" aria-label="${slide.appendix?'Apoyo ':''}${count}. ${escape(slide.title)}"><div class="slide-inner"><div class="slide-topline"><span class="slide-section">${escape(slide.appendix?'Para las preguntas':`Guía · ${slide.section}`)}</span><img class="slide-logo" src="assets/logo.webp" alt="SmartService"></div>${heading}<div class="slide-body">${(templates[slide.kind]||templates.appendix)(slide.data,slide)}</div></div><div class="slide-footer"><div class="source-note">${qualifier?`<span class="qualifier">${escape(qualifier)}</span>`:''}${escape(source)}</div><span class="slide-number">${slide.appendix?'A':''}${String(count).padStart(2,'0')} / ${String(slide.appendix?extras.length:main.length).padStart(2,'0')}</span></div></section>`;
+    return `<section class="slide kind-${slide.kind} ${themes[slide.order]||''}${slide.appendix?' is-appendix':''}" id="slide-${escape(slide.id)}" data-slide-id="${escape(slide.id)}" aria-label="${slide.appendix?'Apoyo ':''}${count}. ${escape(slide.title)}"><div class="slide-inner"><div class="slide-topline"><span class="slide-section">${escape(slide.appendix?'Para las preguntas':`Guía · ${slide.section}`)}</span><img class="slide-logo" src="assets/logo.webp" alt="SmartService"></div>${heading}<div class="slide-body">${(templates[slide.kind]||templates.appendix)(slide.data,slide)}</div></div><div class="slide-footer"><div class="source-note"></div><span class="slide-number">${slide.appendix?'A':''}${String(count).padStart(2,'0')} / ${String(slide.appendix?extras.length:main.length).padStart(2,'0')}</span></div></section>`;
   }).join('');
   document.querySelector('.timer-target').textContent=`/ ${deck.durationMinutes} min`;
 })();
