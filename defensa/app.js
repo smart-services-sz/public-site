@@ -127,8 +127,7 @@
         const label = button.querySelector('[data-timer-label]');
         if (label) label.textContent = timer.startedAt === null ? 'Iniciar' : 'Pausar';
       }
-      document.body.classList.toggle('over-time', value >= (deck.durationMinutes || 23) * 60000);
-      setText('presenter-timing', `Tiempo sugerido para esta idea: ${formatTime((active.duration || 60) * 1000)}. Objetivo total: ${deck.durationMinutes || 23} minutos.`);
+      setText('presenter-timing', `Tiempo sugerido para esta idea: ${formatTime((active.duration || 60) * 1000)}.`);
     }
 
     function renderState() {

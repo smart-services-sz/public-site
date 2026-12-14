@@ -91,5 +91,4 @@
     const heading=slide.kind==='cover'?'':`<h2>${escape(slide.title)}</h2>${slide.subtitle?`<p class="slide-subtitle">${escape(slide.subtitle)}</p>`:''}`;
     return `<section class="slide kind-${slide.kind} ${themes[slide.order]||''}${slide.appendix?' is-appendix':''}" id="slide-${escape(slide.id)}" data-slide-id="${escape(slide.id)}" aria-label="${slide.appendix?'Apoyo ':''}${count}. ${escape(slide.title)}"><div class="slide-inner"><div class="slide-topline"><span class="slide-section">${escape(slide.appendix?'Para las preguntas':`Guía · ${slide.section}`)}</span><img class="slide-logo" src="assets/logo.webp" alt="SmartService"></div>${heading}<div class="slide-body">${(templates[slide.kind]||templates.appendix)(slide.data,slide)}</div></div><div class="slide-footer"><div class="source-note"></div><span class="slide-number">${slide.appendix?'A':''}${String(count).padStart(2,'0')} / ${String(slide.appendix?extras.length:main.length).padStart(2,'0')}</span></div></section>`;
   }).join('');
-  document.querySelector('.timer-target').textContent=`/ ${deck.durationMinutes} min`;
 })();
