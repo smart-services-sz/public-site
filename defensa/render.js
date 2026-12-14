@@ -36,10 +36,31 @@
     sensitivity: d => `<div class="sensitivity-layout"><div><div class="sensitivity-pair"><div><div class="shock">${escape(d.change.value)}</div><div class="shock-label">en el abono</div></div><div class="sensitivity-result"><strong>${number(d.result.value)} M</strong><span>ARS de VAN</span></div></div><p class="risk-conclusion">Sin mejora de cobranza.<br>Los demás supuestos se mantienen.</p></div><div class="risk-list"><div class="risk-line"><strong>Precio</strong><span>Aceptación institucional</span></div><div class="risk-line"><strong>Cobranza</strong><span>Fechas y caja</span></div><div class="risk-line"><strong>Costos</strong><span>Consumos y retenciones</span></div><div class="risk-line"><strong>Soporte</strong><span>Horas disponibles</span></div></div></div>`,
     status: d => `<div class="status-columns">${d.columns.map(column => `<div class="status-column"><span class="label">${escape(column.title)}</span><h3>${escape(column.items[0])}</h3><p>${escape(column.items[1])}</p></div>`).join('')}</div><div class="status-summary">${escape(d.caption)}</div>`,
     milestones: d => `<div class="milestone-list">${d.steps.map(item => `<div class="milestone-block"><span class="when">${escape(item.when)}</span><h3>${escape(item.title)}</h3><p>${escape(item.detail)}</p></div>`).join('')}</div><div class="milestone-gate">${escape(d.gate)}</div>`,
+    gantt: d => ganttChart(d),
     closing: d => `<div class="closing-layout"><div class="closing-claim">Del reclamo<br>a una respuesta<br><em>que pueda seguirse.</em></div><div class="closing-prompts">${d.pillars.map((pillar,index) => `<div class="closing-prompt"><strong>${escape(pillar)}</strong><span>${escape(['Experiencia municipal','Suscripción y acompañamiento','Validación por etapas'][index])}</span></div>`).join('')}</div></div><div class="closing-bottom">La próxima decisión<span>Validar el servicio y su precio</span></div>`,
     cards: d => `<div class="cue-grid ${d.items.length>4?'six':''}">${d.items.map((item,i)=>`<div class="cue-card"><span class="cue-number">${String(i+1).padStart(2,'0')}</span><h3>${escape(item.title)}</h3><p>${escape(item.detail)}</p></div>`).join('')}</div>${d.bottom?`<p class="cue-bottom">${escape(d.bottom)}</p>`:''}`,
     appendix: (d,s) => appendix(d,s)
   };
+
+  function ganttChart(data) {
+    const months = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+    const date = month => `${months[(month - 1) % 12]} ${month <= 12 ? 2027 : 2028}`;
+    const rows = data.rows.map(row => {
+      const period = row.start ? `: ${date(row.start)} a ${date(row.end)}` : '';
+      const bar = row.start ? `<span class="gantt-bar" style="grid-column:${row.start} / span ${row.end-row.start+1}"></span>` : '';
+      const marks = Object.entries(row.marks || {}).map(([month, label]) => {
+        const description = `${date(Number(month))}: ${escape(label)}`;
+        return `<span class="gantt-mark" style="grid-column:${Number(month)}" title="${description}"><span class="sr-only">${description}</span></span>`;
+      }).join('');
+      return `<div class="gantt-row gantt-${escape(row.type)}"><strong>${escape(row.label)}<span class="sr-only">${period}</span></strong><div class="gantt-track">${bar}${marks}</div></div>`;
+    }).join('');
+    return `<div class="gantt-chart">
+      <div class="gantt-row"><strong>Etapas del plan</strong><div class="gantt-years"><b>2027</b><b>2028</b></div></div>
+      <div class="gantt-row" aria-hidden="true"><span></span><div class="gantt-months">${months.concat(months).map(m => `<span>${m}</span>`).join('')}</div></div>
+      ${rows}
+      <div class="gantt-key"><span>◆ Hito de control</span><span class="gantt-key-alta">◆ Alta hipotética</span><a href="${escape(data.detail)}" target="_blank" rel="noopener">Ver las 54 actividades (PDF)</a></div>
+    </div>`;
+  }
 
   function growthChart(series) {
     const baseline = 335, max = Math.max(...series.map(item => item.value)), scale = 270/max;
@@ -61,7 +82,7 @@
     return `<div class="appendix-layout"><div class="appendix-grid">${(d.columns || []).map(column=>`<div class="appendix-item"><h3>${escape(column.title)}</h3><div class="appendix-lines">${column.items.map(item=>`<p>${escape(item)}</p>`).join('')}</div></div>`).join('')}</div>${s.id==='competencia-y-estrategia'?keywordRow(s.keywords):''}${d.bottom?`<div class="appendix-banner">${escape(d.bottom)}</div>`:''}</div>`;
   }
 
-  const themes = {1:'dark',3:'sage',6:'sage',9:'sage',11:'sage',13:'sage',15:'dark',17:'sage',19:'dark'};
+  const themes = {1:'dark',3:'sage',6:'sage',9:'sage',11:'sage',13:'sage',15:'dark',17:'sage',20:'dark'};
   const footnotes = {
     ingresos:'Precios propuestos antes de IVA. Pesos constantes de septiembre de 2026.',
     'trayectoria-operativa':'Proyección del caso central. Saldo operativo preliminar: no equivale a utilidad neta ni a caja.',

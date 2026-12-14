@@ -1042,15 +1042,55 @@ window.SMARTSERVICE_DECK = {
           "Al cierre se evalúan resultados, condiciones de compra, precio, capacidad y financiación. El piloto de la proyección no genera cobros.",
           "Al mes 6, si no hay contratación ni oportunidad documentada con presupuesto y procedimiento, revisar oferta y gasto."
         ],
-        "transition": "Cerrar con las condiciones para continuar.",
+        "transition": "Con esos criterios de decisión, veamos en el Gantt qué se prepara en paralelo y qué depende del piloto.",
         "question": "¿Por qué el piloto tiene hasta 300 casos?",
         "answer": "Es una meta operativa para observar dos meses de uso si el volumen lo permite, no una garantía de representatividad estadística. Si hay menos casos, se informa la muestra y se limita la conclusión. Extender la prueba requiere acuerdo y presupuesto.",
         "caution": "El piloto propuesto de los meses 5 y 6 no tiene cobros. La posterior contratación no está asegurada."
       }
     },
     {
-      "id": "cierre",
+      "id": "gantt",
       "order": 19,
+      "appendix": false,
+      "section": "05 · Plan de acción · 5.2",
+      "title": "Del piloto a la expansión en 24 meses",
+      "kind": "gantt",
+      "keywords": ["Gantt", "Cronograma de implementación y control", "Hitos", "Altas hipotéticas"],
+      "duration": 40,
+      "data": {
+        "rows": [
+          {"label": "Preparación técnica", "type": "plan", "start": 1, "end": 4, "marks": {"4": "Aceptación técnica para el piloto"}},
+          {"label": "Preparación institucional", "type": "plan", "start": 1, "end": 4},
+          {"label": "Piloto y evaluación", "type": "plan", "start": 5, "end": 6, "marks": {"5": "Inicio del uso municipal", "6": "Decisión de continuidad y refuerzo de caja"}},
+          {"label": "Consolidación y réplica", "type": "conditional", "start": 7, "end": 12, "marks": {"12": "Revisión de repetibilidad y capacidad"}},
+          {"label": "Expansión condicionada", "type": "conditional", "start": 13, "end": 24, "marks": {"18": "Revisión de capacidad y demanda"}},
+          {"label": "Operación y sostenibilidad", "type": "conditional", "start": 7, "end": 24, "marks": {"24": "Evaluación de cierre del segundo año"}},
+          {"label": "Control transversal", "type": "control", "start": 1, "end": 24},
+          {"label": "Altas hipotéticas", "type": "alta", "marks": {"7": "Conversión eventual del piloto", "9": "Cliente 2", "11": "Cliente 3", "15": "Cliente 4", "19": "Cliente 5", "23": "Cliente 6"}}
+        ],
+        "detail": "assets/SmartService-Gantt-detallado.pdf"
+      },
+      "source": {
+        "guidePages": [25, 26],
+        "thesisPages": "254–257",
+        "note": "Calendario propuesto. Desde julio de 2027, avanzar depende de los resultados, la financiación y la capacidad. Las altas no son contratos."
+      },
+      "notes": {
+        "opening": "La decisión clave llega en junio de 2027: antes de ampliar el servicio, el municipio y el equipo tienen que saber si se usa y cuánto cuesta sostenerlo.",
+        "cues": [
+          "Enero a abril: en paralelo, verificar los cuatro flujos del producto y acordar alcance, responsables e indicadores con el municipio.",
+          "Mayo y junio: observar el trabajo real. El informe del piloto sirve para decidir si continuar, ajustar o detener la inversión.",
+          "Desde julio, solo si hay condiciones: convertir el piloto, preparar una oferta repetible y sostener a cada municipio que se incorpore. Los rombos de altas son hipótesis, no ventas.",
+          "Revisar capacidad en diciembre de 2027, demanda y dotación en junio de 2028 y sostenibilidad al cierre de 2028. Horas, riesgos y caja se controlan los 24 meses."
+        ],
+        "transition": "El cronograma pone fechas a las decisiones, no a ventas aseguradas. Esa es la condición para crecer.",
+        "question": "¿El calendario compromete seis contratos?",
+        "answer": "No. Son seis incorporaciones hipotéticas. La primera depende del resultado del piloto, del presupuesto y de la contratación municipal; las siguientes también requieren capacidad de soporte y financiación."
+      }
+    },
+    {
+      "id": "cierre",
+      "order": 20,
       "appendix": false,
       "section": "Cierre · Primera parte",
       "title": "De la oportunidad a una prueba real",
