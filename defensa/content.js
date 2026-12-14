@@ -479,22 +479,22 @@ window.SMARTSERVICE_DECK = {
         "items": [
           {
             "title": "Local",
-            "detail": "Cercanía a Funes y al área de Rosario: relevar, capacitar y acompañar cuesta menos"
+            "detail": "Funes ya recibe miles de reclamos al año: la cercanía permite observar el circuito y acompañar el piloto"
           },
           {
             "title": "Económico",
-            "detail": "Ingresos en pesos y costos atados al dólar: cuidar precio, margen y caja"
+            "detail": "El abono se cobra en pesos; WhatsApp, mapas e IA se pagan en dólares: el precio debe cubrir esa brecha"
           },
           {
             "title": "Institucional",
-            "detail": "Comprador público: presupuesto, procedimiento de compra y protección de datos"
+            "detail": "El interés de un funcionario no es un contrato: intervienen presupuesto, compras y la Ley de Datos Personales"
           },
           {
             "title": "Tecnológico",
-            "detail": "Nube, mapas e IA facilitan el servicio, pero están disponibles para todos"
+            "detail": "La cuadrilla tiene que poder subir la foto desde la calle: conectividad y equipos condicionan el uso real"
           }
         ],
-        "bottom": "Oportunidad condicionada: la contratación depende de presupuesto, procedimiento y adopción."
+        "bottom": "Cuatro preguntas antes de vender: ¿está cerca? · ¿cierra el número? · ¿quién firma? · ¿funciona en la calle?"
       },
       "source": {
         "guidePages": [
@@ -507,11 +507,12 @@ window.SMARTSERVICE_DECK = {
         "note": ""
       },
       "notes": {
-        "opening": "El entorno ofrece una oportunidad, pero impone condiciones que no controlamos.",
+        "opening": "El entorno ofrece una oportunidad, pero impone condiciones que no controlamos. Cada factor se recuerda con una pregunta.",
         "cues": [
-          "Cercanía reduce esfuerzo de implementación; cada localidad requiere diagnóstico.",
-          "Ingresos en pesos, costos externos y demoras: cuidar precio y caja.",
-          "Distinguir interés de un funcionario de autorización, procedimiento y pago.",
+          "Local — ¿está cerca?: Funes aporta el antecedente (5.763 ingresos en un año) y la cercanía abarata relevar, capacitar y corregir.",
+          "Económico — ¿cierra el número?: inflación y dólar afectan los consumos externos; facturar no es cobrar, la caja se cuida mes a mes.",
+          "Institucional — ¿quién firma?: el área que necesita el sistema no siempre autoriza el gasto; la Ley 25.326 obliga a proteger los datos del vecino.",
+          "Tecnológico — ¿funciona en la calle?: verificar dispositivos y cobertura donde trabaja la cuadrilla; la nube y la IA también están disponibles para competidores.",
           "Escenario meta: piloto aceptado, medido y replicable; GovTech tiene barreras de confianza y adopción."
         ],
         "transition": "No competimos en un mercado vacío.",
