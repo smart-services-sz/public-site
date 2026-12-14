@@ -82,7 +82,7 @@
     return `<div class="appendix-layout"><div class="appendix-grid">${(d.columns || []).map(column=>`<div class="appendix-item"><h3>${escape(column.title)}</h3><div class="appendix-lines">${column.items.map(item=>`<p>${escape(item)}</p>`).join('')}</div></div>`).join('')}</div>${s.id==='competencia-y-estrategia'?keywordRow(s.keywords):''}${d.bottom?`<div class="appendix-banner">${escape(d.bottom)}</div>`:''}</div>`;
   }
 
-  const themes = {1:'dark',3:'sage',6:'sage',9:'sage',11:'sage',13:'sage',15:'dark',17:'sage',20:'dark'};
+  const themes = {1:'dark',3:'sage',6:'sage',9:'sage',12:'sage',14:'sage',16:'dark',18:'sage',21:'dark'};
   const footnotes = {
     ingresos:'Precios propuestos antes de IVA. Pesos constantes de septiembre de 2026.',
     'trayectoria-operativa':'Proyección del caso central. Saldo operativo preliminar: no equivale a utilidad neta ni a caja.',
