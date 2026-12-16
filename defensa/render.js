@@ -82,25 +82,13 @@
     return `<div class="appendix-layout"><div class="appendix-grid">${(d.columns || []).map(column=>`<div class="appendix-item"><h3>${escape(column.title)}</h3><div class="appendix-lines">${column.items.map(item=>`<p>${escape(item)}</p>`).join('')}</div></div>`).join('')}</div>${s.id==='competencia-y-estrategia'?keywordRow(s.keywords):''}${d.bottom?`<div class="appendix-banner">${escape(d.bottom)}</div>`:''}</div>`;
   }
 
-  const themes = {1:'dark',3:'sage',6:'sage',9:'sage',11:'sage',13:'sage',15:'dark',17:'sage',20:'dark'};
-  const footnotes = {
-    ingresos:'Precios propuestos antes de IVA. Pesos constantes de septiembre de 2026.',
-    'trayectoria-operativa':'Proyección del caso central. Saldo operativo preliminar: no equivale a utilidad neta ni a caja.',
-    'retorno-y-recupero':'Pesos constantes de septiembre de 2026. Flujo del titular, sin condiciones de una inversión externa acordadas.',
-    'capital-necesario':'Pesos constantes de septiembre de 2026. El total incluye los ARS 15,30 M iniciales.',
-    piloto:'Metas propuestas. Dos meses de piloto sin facturación, sujetos a disponibilidad de casos.',
-    'sensibilidad-del-modelo':'Sensibilidad de la tesis. Pesos constantes de septiembre de 2026. Rebaja sin mejora de cobros.'
-  };
+  const themes = {1:'dark',3:'sage',6:'sage',9:'sage',12:'sage',15:'dark',17:'sage',20:'dark'};
   const root=document.getElementById('slides');
   const main=deck.slides.filter(slide=>!slide.appendix);
   const extras=deck.slides.filter(slide=>slide.appendix);
   root.innerHTML=[...deck.slides].sort((a,b)=>a.order-b.order).map(slide=>{
     const count=slide.appendix?extras.indexOf(slide)+1:main.indexOf(slide)+1;
-    const pages=(slide.source?.guidePages||[]).join(', ');
-    const qualifier=footnotes[slide.id] || slide.source?.note || '';
-    const source=pages?`Guía de estudio · pp. ${pages}`:'';
     const heading=slide.kind==='cover'?'':`<h2>${escape(slide.title)}</h2>${slide.subtitle?`<p class="slide-subtitle">${escape(slide.subtitle)}</p>`:''}`;
-    return `<section class="slide kind-${slide.kind} ${themes[slide.order]||''}${slide.appendix?' is-appendix':''}" id="slide-${escape(slide.id)}" data-slide-id="${escape(slide.id)}" aria-label="${slide.appendix?'Apoyo ':''}${count}. ${escape(slide.title)}"><div class="slide-inner"><div class="slide-topline"><span class="slide-section">${escape(slide.appendix?'Para las preguntas':`Guía · ${slide.section}`)}</span><img class="slide-logo" src="assets/logo.webp" alt="SmartService"></div>${heading}<div class="slide-body">${(templates[slide.kind]||templates.appendix)(slide.data,slide)}</div></div><div class="slide-footer"><div class="source-note">${qualifier?`<span class="qualifier">${escape(qualifier)}</span>`:''}${escape(source)}</div><span class="slide-number">${slide.appendix?'A':''}${String(count).padStart(2,'0')} / ${String(slide.appendix?extras.length:main.length).padStart(2,'0')}</span></div></section>`;
+    return `<section class="slide kind-${slide.kind} ${themes[slide.order]||''}${slide.appendix?' is-appendix':''}" id="slide-${escape(slide.id)}" data-slide-id="${escape(slide.id)}" aria-label="${slide.appendix?'Apoyo ':''}${count}. ${escape(slide.title)}"><div class="slide-inner"><div class="slide-topline"><span class="slide-section">${escape(slide.appendix?'Para las preguntas':`Guía · ${slide.section}`)}</span><img class="slide-logo" src="assets/logo.webp" alt="SmartService"></div>${heading}<div class="slide-body">${(templates[slide.kind]||templates.appendix)(slide.data,slide)}</div></div><div class="slide-footer"><div class="source-note"></div><span class="slide-number">${slide.appendix?'A':''}${String(count).padStart(2,'0')} / ${String(slide.appendix?extras.length:main.length).padStart(2,'0')}</span></div></section>`;
   }).join('');
-  document.querySelector('.timer-target').textContent=`/ ${deck.durationMinutes} min`;
 })();

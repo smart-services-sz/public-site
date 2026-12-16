@@ -118,22 +118,22 @@ window.SMARTSERVICE_DECK = {
           {
             "n": "01",
             "title": "Crear",
-            "detail": "Ubicación y constancia"
+            "detail": "El reclamo se registra con ubicación y el vecino recibe constancia"
           },
           {
             "n": "02",
             "title": "Planificar",
-            "detail": "Ruta y asignación"
+            "detail": "Los casos se agrupan en rutas y se asignan a un responsable"
           },
           {
             "n": "03",
             "title": "Intervenir",
-            "detail": "Evidencia y cierre"
+            "detail": "La cuadrilla documenta lo hecho y el cierre queda revisado"
           },
           {
             "n": "04",
             "title": "Comunicar",
-            "detail": "Estado y seguimiento"
+            "detail": "El vecino conoce el estado y puede seguir su caso"
           }
         ],
         "spine": "B2G · SaaS · Alta + abono mensual",
@@ -145,7 +145,7 @@ window.SMARTSERVICE_DECK = {
           6
         ],
         "thesisPages": "12–16 y 37",
-        "note": "Circuito propuesto; aceptación municipal integral pendiente."
+        "note": ""
       },
       "notes": {
         "opening": "La unidad de valor es un reclamo que conserva su identidad mientras cambian las personas que trabajan sobre él.",
@@ -154,7 +154,7 @@ window.SMARTSERVICE_DECK = {
           "Seguir el ejemplo de la luminaria: registrar ubicación y datos, asignar trabajo territorial, dejar evidencia y comunicar el estado.",
           "La IA asiste interpretación y clasificación. Las decisiones y correcciones siguen bajo control humano.",
           "Cada traspaso conserva responsable e historial. Eso permite reconstruir qué pasó y qué falta.",
-          "Presentar este esquema como el circuito comercial propuesto. La primera etapa está descrita como implementada para creación y rutas; el resto y la aceptación integral se explican al mostrar el estado actual."
+          "Presentar este esquema como el circuito comercial: los cuatro flujos ya están desarrollados en el MVP; la validación en uso municipal real se explica al mostrar el estado actual."
         ],
         "transition": "Para llevar ese circuito al municipio, partimos de una base desarrollada y de una validación pendiente.",
         "question": "¿El sistema garantiza que se repare la luminaria?",
@@ -167,42 +167,42 @@ window.SMARTSERVICE_DECK = {
       "order": 4,
       "appendix": false,
       "section": "01 · Descripción general · 1.2",
-      "title": "De la propuesta al servicio municipal",
+      "title": "Del desarrollo al servicio municipal",
       "subtitle": "",
       "kind": "status",
       "keywords": [
-        "Desarrollo inicial",
-        "Aceptación municipal",
-        "Precio por validar"
+        "MVP completo",
+        "Piloto municipal",
+        "Validación comercial"
       ],
       "data": {
         "columns": [
           {
             "title": "Base desarrollada",
             "items": [
-              "Creación del reclamo",
-              "Generación y asignación de rutas"
+              "MVP con los cuatro flujos",
+              "Creación, rutas, intervención y comunicación"
             ],
             "state": "built"
           },
           {
-            "title": "Alcance previsto",
+            "title": "Próximo paso operativo",
             "items": [
-              "Intervención y cierre",
-              "Comunicación y seguimiento"
+              "Piloto en un municipio",
+              "Uso real del circuito y medición de resultados"
             ],
             "state": "planned"
           },
           {
             "title": "Próximo paso comercial",
             "items": [
-              "Circuito completo en uso",
-              "Adopción y disposición a pagar"
+              "Aceptación y contratación",
+              "Adopción, disposición a pagar y primer contrato"
             ],
             "state": "pending"
           }
         ],
-        "caption": "Servicio en validación operativa y comercial"
+        "caption": "Producto desarrollado · validación operativa y comercial en curso"
       },
       "duration": 35,
       "source": {
@@ -211,19 +211,19 @@ window.SMARTSERVICE_DECK = {
           7
         ],
         "thesisPages": "16–23",
-        "note": "La aceptación municipal del circuito completo sigue pendiente."
+        "note": ""
       },
       "notes": {
-        "opening": "La propuesta parte de una base desarrollada y necesita validar el servicio completo con un municipio.",
+        "opening": "El MVP ya está desarrollado con los cuatro flujos núcleo; el próximo paso es validarlo en uso municipal real.",
         "cues": [
-          "Separar los tres estados: construir una función, documentar una evolución y lograr aceptación en uso real.",
-          "La tesis describe como implementados la creación del reclamo y la generación y asignación de rutas.",
-          "La intervención, el cierre y las comunicaciones están documentados en la segunda etapa. La aceptación municipal de los cuatro flujos permanece pendiente.",
+          "Los cuatro flujos están construidos: creación del reclamo, rutas optimizadas, intervención con cierre y comunicación al vecino.",
+          "Distinguir desarrollo de aceptación: una función construida todavía debe demostrarse en uso real con el municipio.",
+          "El piloto mide uso por rol, tiempos de asignación, calidad del registro y esfuerzo de soporte sobre reclamos reales.",
           "No hay ingresos recurrentes acreditados. Las cifras de clientes, cobros y retorno del modelo son proyecciones."
         ],
         "transition": "Veamos qué puede diferenciar esta propuesta para el municipio.",
         "question": "¿La solución ya funciona completa en un municipio?",
-        "answer": "La guía no acredita aceptación municipal integral. Describe implementación inicial para creación y rutas y especificaciones para intervención y comunicación. El avance debe demostrarse con una versión y recorridos reproducibles antes de ampliar la operación.",
+        "answer": "El desarrollo de los cuatro flujos está completo. Lo que falta es la validación en uso municipal real: adopción por rol, resultados medidos y disposición a pagar. Esa validación es el objetivo del piloto.",
         "caution": ""
       }
     },
@@ -239,29 +239,29 @@ window.SMARTSERVICE_DECK = {
         "Circuito completo",
         "Configuración local",
         "Acompañamiento",
-        "Costo de servir"
+        "Especialización municipal"
       ],
       "data": {
         "lead": "La ventaja se demuestra en la operación",
         "factors": [
           {
             "title": "Trazabilidad",
-            "detail": "Historial y responsables"
+            "detail": "Cada caso conserva historial y responsable de principio a fin"
           },
           {
             "title": "Territorio + IA",
-            "detail": "Rutas y asistencia revisable"
+            "detail": "Rutas sobre el mapa y asistencia de IA que el operador puede revisar"
           },
           {
             "title": "Adopción y confianza",
-            "detail": "Capacitación, seguridad, soporte"
+            "detail": "Capacitación por rol, seguridad de datos y soporte cercano"
           },
           {
-            "title": "Sostenibilidad",
-            "detail": "Implementación y precio controlados"
+            "title": "Especialización municipal",
+            "detail": "Áreas, categorías y roles de cada gobierno local se configuran sin desarrollos a medida"
           }
         ],
-        "comparison": "Comparar tareas completas y costo total"
+        "comparison": "La ventaja se demuestra comparando tareas completas y costo total frente a cada alternativa"
       },
       "duration": 45,
       "source": {
@@ -270,7 +270,7 @@ window.SMARTSERVICE_DECK = {
           8
         ],
         "thesisPages": "23–35",
-        "note": "Diferenciación propuesta, pendiente de comparación en uso real."
+        "note": ""
       },
       "notes": {
         "opening": "La apuesta es que la continuidad del circuito y el acompañamiento local hagan más fácil adoptar y sostener la herramienta.",
@@ -304,22 +304,22 @@ window.SMARTSERVICE_DECK = {
         "items": [
           {
             "title": "Misión",
-            "detail": "Centralizar · optimizar · transparentar"
+            "detail": "Centralizar y ordenar la gestión de reclamos con trazabilidad, eficiencia y transparencia"
           },
           {
             "title": "Visión",
-            "detail": "Referencia GovTech local"
+            "detail": "Ser una plataforma GovTech de referencia para gobiernos locales"
           },
           {
             "title": "Oportunidad",
-            "detail": "Fragmentación · demanda recurrente"
+            "detail": "Demanda ciudadana recurrente que hoy se gestiona con canales fragmentados"
           },
           {
             "title": "Capacidades",
-            "detail": "Software · experiencia municipal · configuración"
+            "detail": "Desarrollo de software combinado con conocimiento del funcionamiento municipal"
           }
         ],
-        "bottom": ""
+        "bottom": "Crecer desde Funes hacia otros municipios recién cuando haya adopción, soporte e ingresos suficientes."
       },
       "source": {
         "guidePages": [
@@ -351,33 +351,33 @@ window.SMARTSERVICE_DECK = {
       "title": "Valor y confianza para el municipio",
       "duration": 45,
       "kind": "cards",
-      "subtitle": "",
+      "subtitle": "Qué gana el municipio con la solución tecnológica y con qué valores la prestamos",
       "keywords": [
-        "Funcional",
-        "Imaginario",
-        "Económico",
-        "Valores"
+        "Solución tecnológica",
+        "Orden y confianza",
+        "Costo previsible",
+        "Valores de la empresa"
       ],
       "data": {
         "items": [
           {
-            "title": "Funcional",
-            "detail": "Historial · rutas · soporte"
+            "title": "Solución tecnológica",
+            "detail": "Un solo circuito con historial, rutas e indicadores: cada rol completa su tarea sin perder el caso"
           },
           {
-            "title": "Imaginario",
-            "detail": "Orden · control · confianza"
+            "title": "Orden y confianza",
+            "detail": "Cada reclamo con responsable y estado: el municipio puede responder qué pasó y quién actuó"
           },
           {
-            "title": "Económico",
-            "detail": "Alta · abono · costo total"
+            "title": "Costo previsible",
+            "detail": "Alta + abono con alcance definido: capacidad, soporte y costo total conocidos de antemano"
           },
           {
-            "title": "Valores",
-            "detail": "Transparencia · seguridad · ética en IA"
+            "title": "Valores de la empresa",
+            "detail": "Transparencia · seguridad de datos · ética en IA · cercanía · simplicidad · mejora continua"
           }
         ],
-        "bottom": ""
+        "bottom": "La plataforma aporta continuidad, información y trazabilidad; la decisión pública y la resolución siguen siendo municipales."
       },
       "source": {
         "guidePages": [
@@ -390,9 +390,10 @@ window.SMARTSERVICE_DECK = {
       "notes": {
         "opening": "El valor no está solamente en la plataforma, sino en lo que permite hacer y en la confianza que genera.",
         "cues": [
-          "Operadores: derivar; cuadrillas: intervenir; autoridades: decidir; vecinos: seguir.",
-          "Levitt: básico = gestionar demanda; esperado = circuito y seguridad; aumentado = acompañamiento; potencial = nuevas integraciones y analítica.",
-          "Valores: orientación al ciudadano, simplicidad, calidad, adaptabilidad y mejora continua."
+          "Funcional: el operador deriva, la cuadrilla documenta, la autoridad decide y el vecino sigue su caso.",
+          "Imaginario: la expectativa de orden y control debe sostenerse con funcionamiento verificable. Levitt: básico = gestionar demanda; esperado = circuito y seguridad; aumentado = acompañamiento; potencial = integraciones y analítica.",
+          "Económico: el comprador evalúa utilidad y costo conjunto; el abono debe cubrir soporte, consumos y parte de la estructura.",
+          "Valores con consecuencia concreta: registrar decisiones y cambios de estado, proteger datos personales, revisar las sugerencias de IA y comprometer fechas según capacidad."
         ],
         "transition": "Para convertir valor en resultados, necesitamos una estrategia medible.",
         "question": "¿Qué diferencia el producto aumentado del potencial?",
@@ -411,30 +412,30 @@ window.SMARTSERVICE_DECK = {
       "subtitle": "",
       "keywords": [
         "Diferenciación enfocada",
-        "Resultados",
-        "Sostenibilidad",
-        "Inserción consultiva"
+        "Inserción consultiva",
+        "Resultados medibles",
+        "Sostenibilidad"
       ],
       "data": {
         "items": [
           {
             "title": "Diferenciación enfocada",
-            "detail": "Núcleo común · modularidad · alianzas"
-          },
-          {
-            "title": "Resultados",
-            "detail": "Asignación · adopción · trazabilidad"
-          },
-          {
-            "title": "Sostenibilidad",
-            "detail": "Soporte · renovación · costo"
+            "detail": "Especialización en gobiernos locales: un núcleo común que se configura por municipio, sin rehacer el producto"
           },
           {
             "title": "Inserción consultiva",
-            "detail": "Diagnóstico → demostración → piloto"
+            "detail": "Diagnóstico → demostración → piloto acotado → contratación, acompañando a cada organismo"
+          },
+          {
+            "title": "Resultados medibles",
+            "detail": "Asignación más rápida, uso efectivo por rol y casos con historial completo"
+          },
+          {
+            "title": "Sostenibilidad",
+            "detail": "El abono cubre soporte y consumos; se crece solo con capacidad y caja disponibles"
           }
         ],
-        "bottom": ""
+        "bottom": "Primero comprobar utilidad en un piloto; expandir recién cuando la prestación se repite con costos controlados."
       },
       "source": {
         "guidePages": [
@@ -448,9 +449,10 @@ window.SMARTSERVICE_DECK = {
       "notes": {
         "opening": "La estrategia es concentrar recursos y comprobar utilidad antes de expandir.",
         "cues": [
-          "Iniciativas: verificar núcleo, piloto, indicadores, IA progresiva, precios, capacitación, seguridad y retroalimentación.",
-          "Medir tiempo de asignación, activación interna, calidad del registro y sostenibilidad.",
-          "Implementar mediante relevamiento, configuración, capacitación, prueba y puesta en marcha."
+          "Diferenciación: concentrarse en una necesidad específica y un segmento delimitado; la modularidad evita desarrollos a medida por cliente.",
+          "Inserción: relevamiento, configuración, capacitación, prueba y puesta en marcha; las alianzas facilitan acceso, no reemplazan el procedimiento de compra.",
+          "Resultados: medir tiempo de asignación, activación interna por rol y calidad del registro, con períodos y categorías equivalentes.",
+          "Sostenibilidad: controlar horas de soporte, consumos y plazo de cobro por municipio antes de habilitar nuevas altas."
         ],
         "transition": "Veamos ahora las condiciones externas y competitivas.",
         "question": "¿Cómo se demuestra adopción?",
@@ -477,22 +479,22 @@ window.SMARTSERVICE_DECK = {
         "items": [
           {
             "title": "Local",
-            "detail": "Funes · Rosario · Santa Fe"
+            "detail": "Funes ya recibe miles de reclamos al año: la cercanía permite observar el circuito y acompañar el piloto"
           },
           {
             "title": "Económico",
-            "detail": "Inflación · dólar · cobranza"
+            "detail": "El abono se cobra en pesos; WhatsApp, mapas e IA se pagan en dólares: el precio debe cubrir esa brecha"
           },
           {
             "title": "Institucional",
-            "detail": "Presupuesto · compra pública · datos"
+            "detail": "El interés de un funcionario no es un contrato: intervienen presupuesto, compras y la Ley de Datos Personales"
           },
           {
             "title": "Tecnológico",
-            "detail": "Nube · mapas · IA · conectividad"
+            "detail": "La cuadrilla tiene que poder subir la foto desde la calle: conectividad y equipos condicionan el uso real"
           }
         ],
-        "bottom": ""
+        "bottom": "Cuatro preguntas antes de vender: ¿está cerca? · ¿cierra el número? · ¿quién firma? · ¿funciona en la calle?"
       },
       "source": {
         "guidePages": [
@@ -505,11 +507,12 @@ window.SMARTSERVICE_DECK = {
         "note": ""
       },
       "notes": {
-        "opening": "El entorno ofrece una oportunidad, pero impone condiciones que no controlamos.",
+        "opening": "El entorno ofrece una oportunidad, pero impone condiciones que no controlamos. Cada factor se recuerda con una pregunta.",
         "cues": [
-          "Cercanía reduce esfuerzo de implementación; cada localidad requiere diagnóstico.",
-          "Ingresos en pesos, costos externos y demoras: cuidar precio y caja.",
-          "Distinguir interés de un funcionario de autorización, procedimiento y pago.",
+          "Local — ¿está cerca?: Funes aporta el antecedente (5.763 ingresos en un año) y la cercanía abarata relevar, capacitar y corregir.",
+          "Económico — ¿cierra el número?: inflación y dólar afectan los consumos externos; facturar no es cobrar, la caja se cuida mes a mes.",
+          "Institucional — ¿quién firma?: el área que necesita el sistema no siempre autoriza el gasto; la Ley 25.326 obliga a proteger los datos del vecino.",
+          "Tecnológico — ¿funciona en la calle?: verificar dispositivos y cobertura donde trabaja la cuadrilla; la nube y la IA también están disponibles para competidores.",
           "Escenario meta: piloto aceptado, medido y replicable; GovTech tiene barreras de confianza y adopción."
         ],
         "transition": "No competimos en un mercado vacío.",
@@ -522,37 +525,94 @@ window.SMARTSERVICE_DECK = {
     },
     {
       "id": "competencia",
-      "section": "02 · Análisis estratégico · 2.2",
-      "title": "Competir por un servicio completo",
-      "duration": 55,
+      "section": "02 · Análisis estratégico · 2.2.1",
+      "title": "Competir frente a alternativas reales",
+      "duration": 45,
       "kind": "cards",
       "subtitle": "",
       "keywords": [
         "Competidores",
         "Sustitutos",
-        "Cadena de valor",
+        "Dato clave",
+        "Comparación válida"
+      ],
+      "data": {
+        "items": [
+          {
+            "title": "Competidores directos",
+            "detail": "Munify y MuniDigital también comunican WhatsApp, IA y geolocalización"
+          },
+          {
+            "title": "Sustitutos",
+            "detail": "Portales propios · planillas y mensajes · desarrollos a medida"
+          },
+          {
+            "title": "Dato clave",
+            "detail": "Funes ya tiene un portal de reclamos: la brecha está en la continuidad posterior"
+          },
+          {
+            "title": "Comparación válida",
+            "detail": "Tareas completas y costo total para un alcance equivalente, no listas de funciones"
+          }
+        ],
+        "bottom": "Sin tarifas homogéneas no puede afirmarse menor precio: la ventaja se demuestra en uso real."
+      },
+      "source": {
+        "guidePages": [
+          16
+        ],
+        "thesisPages": "160–169",
+        "note": ""
+      },
+      "notes": {
+        "opening": "El municipio puede contratar otra plataforma, desarrollar la suya, ampliar un sistema existente o seguir trabajando como hasta ahora.",
+        "cues": [
+          "Munify y MuniDigital comunican funciones similares: tener IA o WhatsApp no acredita exclusividad.",
+          "También compiten antecedentes públicos, desarrollos internos, consultoras y herramientas informales.",
+          "Funes ya recibe reclamos digitales; la oportunidad es la continuidad entre recepción, intervención y comunicación.",
+          "Una comparación válida exige igual volumen, alcance, integración, soporte, plazo e impuestos."
+        ],
+        "transition": "Si la ventaja es el circuito completo, veamos dónde se crea ese valor y qué no puede fallar.",
+        "question": "¿SmartService es más barato que Munify o MuniDigital?",
+        "answer": "No puede afirmarse: la tesis no dispone de tarifas homogéneas. Habría que igualar volumen, alcance, soporte, plazo e impuestos y observar las mismas tareas con cada alternativa.",
+        "caution": ""
+      },
+      "appendix": false,
+      "order": 10
+    },
+    {
+      "id": "cadena-y-factores",
+      "section": "02 · Análisis estratégico · 2.2.2–2.2.4",
+      "title": "Dónde se crea el valor y qué no puede fallar",
+      "duration": 45,
+      "kind": "cards",
+      "subtitle": "Dos cadenas conectadas: la nuestra sostiene el servicio; la del municipio resuelve el reclamo",
+      "keywords": [
+        "Qué es la cadena de valor",
+        "Nuestra cadena",
+        "Cadena del municipio",
         "Factores críticos"
       ],
       "data": {
         "items": [
           {
-            "title": "Competidores",
-            "detail": "Munify · MuniDigital"
+            "title": "Qué es la cadena de valor",
+            "detail": "Los pasos que convierten el trabajo en utilidad: si un paso falla, el valor se pierde"
           },
           {
-            "title": "Sustitutos",
-            "detail": "Portales propios · planillas · software a medida"
-          },
-          {
-            "title": "Cadena de valor",
+            "title": "Nuestra cadena",
             "detail": "Relevar → configurar → capacitar → sostener"
           },
           {
+            "title": "Cadena del municipio",
+            "detail": "Recibir → asignar → intervenir → comunicar"
+          },
+          {
             "title": "Factores críticos",
-            "detail": "Adopción · confianza · costo · reputación"
+            "detail": "Lo que no puede fallar: que se contrate, que se use y que se pueda sostener"
           }
         ],
-        "bottom": ""
+        "bottom": "El valor se juega en los traspasos: registrar bien una luminaria sirve poco si nadie queda responsable."
       },
       "source": {
         "guidePages": [
@@ -560,24 +620,25 @@ window.SMARTSERVICE_DECK = {
           17,
           18
         ],
-        "thesisPages": "160–198",
+        "thesisPages": "169–198",
         "note": ""
       },
       "notes": {
-        "opening": "El municipio puede elegir una plataforma, construirla o mantener sus herramientas actuales.",
+        "opening": "Idea simple para recordar: la cadena de valor son los pasos que convierten el trabajo en utilidad. Hay dos cadenas conectadas: la nuestra sostiene el servicio y la del municipio resuelve el reclamo.",
         "cues": [
-          "Munify también comunica WhatsApp, IA y geolocalización; no son exclusivos. No hay tarifas homogéneas para afirmar menor precio.",
-          "Cadena municipal: recibir, clasificar, asignar, intervenir, registrar y comunicar.",
-          "Fortalezas: conocimiento y capacidad técnica; debilidades: poca trayectoria, recursos y dependencia del fundador.",
-          "Comparar resultado, adopción, soporte y costo total en tareas equivalentes."
+          "Nuestra cadena: relevar necesidades, configurar el municipio, capacitar usuarios y sostener el servicio midiendo resultados.",
+          "Cadena municipal: recibir, clasificar, asignar, intervenir, registrar y comunicar. El valor se pierde en los traspasos.",
+          "Factor crítico: condición cuya falla compromete el negocio aunque el resto funcione. Los quince de la tesis se agrupan en cinco: por qué contratar, cómo lograr uso, cómo sostener, cómo escalar y cómo renovar.",
+          "Fortalezas: conocimiento local y capacidad técnica. Límites: poca trayectoria, recursos y dependencia del fundador.",
+          "El tiempo total de reparación depende también de cuadrillas, vehículos y materiales: no atribuirlo todo al software."
         ],
         "transition": "El FODA transforma estas observaciones en decisiones.",
-        "question": "¿Cuál es la ventaja defendible?",
-        "answer": "Especialización y continuidad con implementación repetible, si se comprueba en uso real.",
+        "question": "¿Qué es un factor crítico de éxito?",
+        "answer": "Una condición cuya falla puede comprometer el negocio aunque lo demás funcione. Por eso se observan uso por rol, tiempos de asignación, horas de soporte y contribución por cliente.",
         "caution": ""
       },
       "appendix": false,
-      "order": 10
+      "order": 11
     },
     {
       "id": "foda",
@@ -596,22 +657,22 @@ window.SMARTSERVICE_DECK = {
         "items": [
           {
             "title": "F · Fortalezas",
-            "detail": "Conocimiento local · tecnología · integración"
+            "detail": "Conocimiento del circuito local, capacidad técnica y un MVP que une los cuatro flujos"
           },
           {
             "title": "O · Oportunidades",
-            "detail": "Modernización · trazabilidad · demanda"
+            "detail": "Necesidad de modernización, demandas recurrentes e interés por la trazabilidad"
           },
           {
             "title": "D · Debilidades",
-            "detail": "Trayectoria · recursos · dependencia"
+            "detail": "Poca trayectoria comercial, recursos limitados y dependencia del fundador"
           },
           {
             "title": "A · Amenazas",
-            "detail": "Presupuesto · competencia · inflación"
+            "detail": "Restricciones presupuestarias, competidores instalados, inflación y cambios políticos"
           }
         ],
-        "bottom": ""
+        "bottom": "Lo interno se puede trabajar; lo externo se monitorea: el daño aparece cuando se combinan."
       },
       "source": {
         "guidePages": [
@@ -624,69 +685,13 @@ window.SMARTSERVICE_DECK = {
         "opening": "El diagnóstico separa lo interno de lo externo.",
         "cues": [
           "Fortalezas y debilidades son propias; oportunidades y amenazas provienen del entorno.",
-          "La primera etapa desarrollada es una fortaleza, pero el impacto aún debe validarse.",
-          "Ejemplo: depender de un municipio es debilidad; su recorte presupuestario es amenaza."
+          "El MVP desarrollado con los cuatro flujos es una fortaleza, pero el impacto aún debe validarse.",
+          "Ejemplo: depender de un municipio es debilidad; su recorte presupuestario es amenaza.",
+          "Cruces en una frase: FO medir en territorio, DO construir confianza, FA competir con evidencia, DA cuidar recursos y caja."
         ],
-        "transition": "Lo importante es qué hacemos con ese diagnóstico.",
+        "transition": "Ese diagnóstico orienta una entrada gradual: veamos el mercado inicial.",
         "question": "¿Qué diferencia una debilidad de una amenaza?",
         "answer": "La debilidad es interna; la amenaza es externa.",
-        "caution": ""
-      },
-      "appendix": false,
-      "order": 11
-    },
-    {
-      "id": "cruces",
-      "section": "03 · Análisis FODA · 3.2–3.3",
-      "title": "Del diagnóstico a las decisiones",
-      "duration": 40,
-      "kind": "cards",
-      "subtitle": "",
-      "keywords": [
-        "FO",
-        "DO",
-        "FA",
-        "DA"
-      ],
-      "data": {
-        "items": [
-          {
-            "title": "FO · Aprender en territorio",
-            "detail": "Piloto local · evidencia"
-          },
-          {
-            "title": "DO · Construir confianza",
-            "detail": "Entrevistas · referencias · presupuesto"
-          },
-          {
-            "title": "FA · Competir con evidencia",
-            "detail": "Servicio verificable · costo total"
-          },
-          {
-            "title": "DA · Cuidar recursos",
-            "detail": "Control de alcance · consumos · caja"
-          }
-        ],
-        "bottom": ""
-      },
-      "source": {
-        "guidePages": [
-          19,
-          20
-        ],
-        "thesisPages": "200–211",
-        "note": ""
-      },
-      "notes": {
-        "opening": "La prioridad es aprovechar fortalezas para validar, mientras se contienen los riesgos.",
-        "cues": [
-          "FO y DA comienzan juntos: producir evidencia y controlar recursos.",
-          "DO construye cartera calificada; FA usa lo aprendido para competir.",
-          "Industria atractiva por recurrencia y reutilización, condicionada a contratación, adopción y cobranza."
-        ],
-        "transition": "Con esta estrategia podemos delimitar el mercado inicial.",
-        "question": "¿Cuándo expandir?",
-        "answer": "Cuando haya uso, resultados, contribución y soporte suficientes.",
         "caution": ""
       },
       "appendix": false,
@@ -736,7 +741,7 @@ window.SMARTSERVICE_DECK = {
           21
         ],
         "thesisPages": "211–218",
-        "note": "Territorios de entrada propuestos, sin contratos acreditados."
+        "note": ""
       },
       "notes": {
         "opening": "La entrada está pensada para gobiernos locales cercanos que pueda conocer y acompañar con una estructura pequeña.",
@@ -774,19 +779,19 @@ window.SMARTSERVICE_DECK = {
         "users": [
           {
             "title": "Atención",
-            "detail": "Registra y deriva"
+            "detail": "Registra, clasifica y deriva los reclamos"
           },
           {
             "title": "Cuadrillas",
-            "detail": "Intervienen"
+            "detail": "Reciben rutas y documentan la intervención"
           },
           {
             "title": "Autoridades",
-            "detail": "Deciden con información"
+            "detail": "Consultan pendientes y deciden prioridades"
           },
           {
             "title": "Vecinos",
-            "detail": "Reclaman y consultan"
+            "detail": "Reclaman y siguen el estado de su caso"
           }
         ]
       },
@@ -851,7 +856,7 @@ window.SMARTSERVICE_DECK = {
           23
         ],
         "thesisPages": "235–248",
-        "note": "Agregado informado del sistema anterior; no representa ventas ni resultados de SmartService."
+        "note": ""
       },
       "notes": {
         "opening": "La tesis informa 5.763 ingresos en el sistema municipal de Funes durante un año, y más de la mitad corresponde a alumbrado.",
@@ -887,30 +892,30 @@ window.SMARTSERVICE_DECK = {
         "items": [
           {
             "title": "01 · Consolidar MVP",
-            "detail": "Cuatro flujos · aceptación"
+            "detail": "Verificar los cuatro flujos y dejar un núcleo aceptable para uso controlado"
           },
           {
             "title": "02 · Implementar piloto",
-            "detail": "Alcance · capacitación"
+            "detail": "Configurar y capacitar en una localidad accesible, con reclamos reales"
           },
           {
             "title": "03 · Medir y validar",
-            "detail": "Uso · resultados · esfuerzo"
+            "detail": "Documentar uso, resultados y cuánto esfuerzo demandó acompañar"
           },
           {
             "title": "04 · Ajustar versión comercial",
-            "detail": "Manuales · contrato · precio"
+            "detail": "Corregir lo observado y preparar manuales, contrato y precios"
           },
           {
             "title": "05 · Comercializar",
-            "detail": "Diagnóstico · demostración"
+            "detail": "Diagnóstico, demostración y propuestas en localidades cercanas"
           },
           {
             "title": "06 · Sostener",
-            "detail": "Costos · abonos · equilibrio"
+            "detail": "El ingreso recurrente debe cubrir la prestación recurrente"
           }
         ],
-        "bottom": ""
+        "bottom": "Lo aprendido en el piloto corrige precio, alcance y capacitación antes de replicar en otra localidad."
       },
       "source": {
         "guidePages": [
@@ -940,7 +945,7 @@ window.SMARTSERVICE_DECK = {
       "appendix": false,
       "section": "05 · Plan de acción · 5.2",
       "title": "Seis meses para decidir la continuidad",
-      "subtitle": "",
+      "subtitle": "Cada etapa responde una pregunta antes de comprometer más recursos",
       "kind": "milestones",
       "keywords": [
         "Aceptar el núcleo",
@@ -953,25 +958,25 @@ window.SMARTSERVICE_DECK = {
           {
             "title": "Preparación",
             "when": "Meses 1–4",
-            "detail": "180 h · pruebas y documentación"
+            "detail": "¿El producto está listo? 180 h de pruebas y documentación, y acuerdo del piloto"
           },
           {
             "title": "Piloto",
             "when": "Meses 5–6",
-            "detail": "Un municipio · uso y costos"
+            "detail": "¿Se usa y cuánto cuesta? Un municipio con reclamos reales, sin facturar"
           },
           {
             "title": "Conversión",
             "when": "Meses 7–12",
-            "detail": "Altas secuenciales condicionadas"
+            "detail": "¿Alguien lo contrata? Primeras altas de a una, si hay resultados y fondos"
           },
           {
             "title": "Expansión y revisión",
             "when": "Meses 13–24",
-            "detail": "Equilibrio · costos · renovaciones"
+            "detail": "¿Se puede repetir? Crecer solo con capacidad, costos y renovaciones comprobados"
           }
         ],
-        "gate": "USD 10.000 iniciales previstos · refuerzo desde mes 6"
+        "gate": "USD 10.000 cubren solo la validación inicial: desde el mes 6, continuar exige resultados y nuevos fondos"
       },
       "duration": 45,
       "source": {
@@ -980,15 +985,16 @@ window.SMARTSERVICE_DECK = {
           26
         ],
         "thesisPages": "254–257",
-        "note": "Calendario relativo propuesto; continuidad sujeta a resultados y fondos."
+        "note": ""
       },
       "notes": {
         "opening": "La inversión se ordena en etapas que reducen una incertidumbre concreta antes de asumir más compromisos.",
         "cues": [
-          "Mes 1: verificar versión. Meses 1–4: 180 h de preparación y 5 h comerciales mensuales.",
-          "Meses 5–6: piloto con fundador y colaborador parcial; informe de uso, costo y continuidad.",
-          "USD 10.000 es presupuesto inicial supuesto, no financiación completa; refuerzo desde mes 6.",
-          "Desde mes 7: contratación condicionada; meses 13–18 expansión; 19–24 revisión de equilibrio y renovación."
+          "Lógica del calendario: ninguna etapa compromete la siguiente; se avanza con evidencia, no con fechas.",
+          "Meses 1–4: 180 h del fundador para estabilizar, probar y documentar, más 5 h comerciales mensuales para acordar referente, alcance y agenda del piloto.",
+          "Meses 5–6: piloto con colaborador parcial; termina con un informe de uso y costos y una decisión explícita de continuidad.",
+          "USD 10.000 es el presupuesto inicial supuesto, no la financiación completa: el flujo integrado requiere refuerzo desde el mes 6.",
+          "Desde el mes 7: contratación condicionada a contrato, caja y capacidad; meses 13–18, expansión; 19–24, revisión de equilibrio y renovaciones."
         ],
         "transition": "El piloto necesita criterios concretos de medición.",
         "question": "¿Qué harías si el piloto no convierte?",
@@ -1002,7 +1008,7 @@ window.SMARTSERVICE_DECK = {
       "appendix": false,
       "section": "05 · Plan de acción · 5.2",
       "title": "Medir antes de crecer",
-      "subtitle": "",
+      "subtitle": "El piloto responde dos preguntas: ¿el municipio usa el circuito? ¿Cuánto cuesta sostenerlo?",
       "kind": "pilot",
       "keywords": [
         "Uso real",
@@ -1015,12 +1021,12 @@ window.SMARTSERVICE_DECK = {
         "sample": "Hasta 300 reclamos válidos",
         "scope": "Un municipio, circuito completo",
         "metrics": [
-          "Uso por rol",
-          "Tiempo de asignación",
-          "Registros completos",
-          "Horas de soporte"
+          "¿Lo usan? · tareas por rol",
+          "¿Ordena? · tiempo de asignación",
+          "¿Deja constancia? · registros completos",
+          "¿Qué cuesta? · horas de soporte"
         ],
-        "decision": "Continuar, ajustar o detener",
+        "decision": "Con esos datos se decide: continuar, ajustar o detener",
         "phase": "Propuesto para los meses 5 y 6"
       },
       "duration": 45,
@@ -1030,7 +1036,7 @@ window.SMARTSERVICE_DECK = {
           26
         ],
         "thesisPages": "254–257",
-        "note": "Metas y calendario propuestos; sin resultados obtenidos."
+        "note": ""
       },
       "notes": {
         "opening": "El primer objetivo es observar si el municipio usa el circuito y cuánto cuesta sostenerlo.",
@@ -1073,7 +1079,7 @@ window.SMARTSERVICE_DECK = {
       "source": {
         "guidePages": [25, 26],
         "thesisPages": "254–257",
-        "note": "Calendario propuesto. Desde julio de 2027, avanzar depende de los resultados, la financiación y la capacidad. Las altas no son contratos."
+        "note": ""
       },
       "notes": {
         "opening": "La decisión clave llega en junio de 2027: antes de ampliar el servicio, el municipio y el equipo tienen que saber si se usa y cuánto cuesta sostenerlo.",
@@ -1128,7 +1134,7 @@ window.SMARTSERVICE_DECK = {
         ],
         "transition": "Gracias. Quedo a disposición para las preguntas sobre estos cinco puntos.",
         "question": "¿Cuál es el próximo paso?",
-        "answer": "Completar la aceptación del núcleo y ejecutar un piloto acotado con criterios de continuidad.",
+        "answer": "Validar el MVP completo en un piloto acotado con criterios de continuidad.",
         "caution": ""
       }
     },
@@ -1152,19 +1158,19 @@ window.SMARTSERVICE_DECK = {
           {
             "title": "Qué comparar",
             "items": [
-              "Tarea completa",
-              "Adopción",
-              "Soporte",
-              "Costo total"
+              "La tarea completa, no la lista de funciones",
+              "El esfuerzo de adopción y capacitación",
+              "El soporte y la continuidad del proveedor",
+              "El costo total para un alcance equivalente"
             ]
           },
           {
             "title": "Qué construir",
             "items": [
-              "Evidencia de uso",
-              "Configuración reutilizable",
-              "Documentación",
-              "Control de alcance"
+              "Evidencia de uso real en el piloto",
+              "Configuración reutilizable entre municipios",
+              "Documentación que reduzca la dependencia del fundador",
+              "Control de alcance, consumos y caja"
             ]
           }
         ],
@@ -1180,7 +1186,7 @@ window.SMARTSERVICE_DECK = {
           20
         ],
         "thesisPages": "23–28, 160–211",
-        "note": "Comparación de ofertas sin actualización externa posterior a la revisión."
+        "note": ""
       },
       "notes": {
         "opening": "La comparación parte de las alternativas que el municipio realmente tiene disponibles.",
