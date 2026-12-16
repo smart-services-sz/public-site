@@ -11,10 +11,10 @@ Tiene dos vistas del mismo contenido:
 
 ## Cómo abrirla
 
-Desde la carpeta `public-site`, con cualquier servidor estático:
+Desde la carpeta `public-site`, levantá un servidor estático local:
 
 ```powershell
-python -m http.server 8080 --directory public-site
+python -m http.server 8080 --bind localhost
 ```
 
 Luego abrir `http://localhost:8080/defensa-tecnica/` (presentación) o `http://localhost:8080/defensa-tecnica/relevamiento.html` (documento). También funciona abriendo `index.html` directamente desde el disco.

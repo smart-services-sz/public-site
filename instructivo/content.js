@@ -18,7 +18,7 @@ window.SS_GUIDE = {
     { core: 'CORE 1', title: 'Registrar', text: 'El ciudadano informa el problema por WhatsApp o web. El sistema interpreta, valida la dirección y devuelve un código **REC-…**.', roles: ['ciudadano', 'admin'] },
     { core: 'CORE 2', title: 'Planificar y asignar', text: 'El administrador define planes por área y genera rutas optimizadas que asigna a un agente.', roles: ['admin'] },
     { core: 'CORE 3', title: 'Intervenir y cerrar', text: 'El agente registra el resultado de cada parada. El administrador revisa la resolución, pide otra visita o cierra.', roles: ['agente', 'admin'] },
-    { core: 'CORE 4', title: 'Seguir y notificar', text: 'Cada cambio de estado se notifica. El ciudadano consulta, confirma o reclama.', roles: ['ciudadano'] }
+    { core: 'CORE 4', title: 'Seguir y notificar', text: 'Consultá el estado sin esperar un aviso. Para algunos cambios, el sistema intenta avisarte por WhatsApp si el canal está habilitado.', roles: ['ciudadano'] }
   ],
 
   sections: [
@@ -79,7 +79,7 @@ window.SS_GUIDE = {
         result: { title: 'Reclamo registrado', lines: ['Codigo de seguimiento: REC-7Q2M9K', 'Guarda el codigo para consultar el estado.'] }
       },
       tips: [
-        'Con un **teléfono** te llegan por WhatsApp los avisos de cambio de estado. Con **solo un correo** no hay avisos: el estado se consulta desde [[Seguimiento de reclamo]].',
+        'Con un **teléfono** podés recibir avisos si el cambio de estado admite notificación y WhatsApp está habilitado. Con **solo un correo** no hay envío por correo. En ambos casos podés consultar desde [[Seguimiento de reclamo]].',
         'Para consultar, se usan los mismos dígitos que cargaste acá. Si escribís el teléfono con código de país (+54 9 341 555-1234), también podés consultarlo por WhatsApp con **ESTADO REC-…**.'
       ],
       warnings: [
@@ -100,7 +100,7 @@ window.SS_GUIDE = {
       table: {
         columns: ['Estado', 'Qué significa', 'Qué podés hacer'],
         rows: [
-          ['Pendiente', 'Lo recibimos y está esperando que lo asignen al área correspondiente.', 'Esperar. Te avisamos cuando cambie.'],
+          ['Pendiente', 'Lo recibimos y está esperando que lo asignen al área correspondiente.', 'Volvé a consultar el estado más adelante, aunque no recibas un aviso.'],
           ['En proceso', 'El área responsable ya está trabajando en tu reclamo.', 'Esperar la visita.'],
           ['Resuelto', 'El municipio lo marcó como resuelto.', 'Por WhatsApp: tocar un botón del aviso, o responder **REC-… CONFORME** o **REC-… DISCONFORME: motivo**.'],
           ['Rechazado', 'El municipio no pudo darle curso.', 'Si el problema sigue, registrar un nuevo reclamo con más detalles.'],
@@ -124,10 +124,10 @@ window.SS_GUIDE = {
     {
       id: 'respuesta-ciudadano', roles: ['ciudadano'], core: 'CORE 4', group: 'Ciudadano',
       title: 'Recibir avisos y responder cuando se resuelve',
-      summary: 'Si el reclamo tiene un teléfono, cada cambio a en proceso, resuelto, cerrado o rechazado te llega por WhatsApp. Desde ese aviso podés confirmar la solución, avisar que el problema sigue o pedir la reapertura.',
+      summary: 'Por defecto se consideran los cambios a **en proceso**, **resuelto**, **cerrado** o **rechazado**, excepto si los provocó tu propia respuesta. Si el reclamo tiene un teléfono y WhatsApp está habilitado, el sistema intenta enviar un aviso; la entrega no está garantizada.',
       where: 'WhatsApp',
       steps: [
-        { title: 'Recibí el aviso', text: 'Llega “Actualización SmartService: el reclamo REC-ABC123 se encuentra resuelto. Usa los botones para responder.” con tres botones: [[Confirmar resolución]], [[No se resolvió]] y [[Solicitar reapertura]].' },
+        { title: 'Si recibís un aviso por WhatsApp', text: 'El aviso incluye el código y el estado. Según la plantilla configurada, vas a ver botones como [[Confirmar resolución]], [[No se resolvió]] y [[Solicitar reapertura]]. Si no recibís el aviso, consultá el estado desde [[Seguimiento de reclamo]] o con **ESTADO REC-…** por WhatsApp.' },
         { title: 'Si quedó bien', text: 'Tocá [[Confirmar resolución]] o respondé **REC-ABC123 CONFORME**. Respuesta: “¡Gracias por avisarnos! Registramos que el reclamo REC-ABC123 quedó resuelto.” El estado no cambia: el cierre lo hace el municipio.' },
         { title: 'Si el problema sigue', text: 'Tocá [[No se resolvió]] o respondé **REC-ABC123 DISCONFORME: comentario**. Respuesta: “Gracias por contarnos. Registramos que el reclamo REC-ABC123 no quedó resuelto y el municipio va a continuar el seguimiento.” El reclamo vuelve a **en proceso**. Si ya estaba **cerrado**, se toma como pedido de reapertura.' },
         { title: 'Si ya estaba cerrado y volvió a pasar', text: 'Tocá [[Solicitar reapertura]] o escribí **REC-ABC123 REABRIR: comentario**. Respuesta: “Listo, pedimos reabrir el reclamo REC-ABC123. El municipio lo va a volver a revisar y te avisamos por acá.” El reclamo vuelve a **en proceso**.' }
@@ -146,6 +146,7 @@ window.SS_GUIDE = {
         'Al escribir, usá las palabras **CONFORME**, **DISCONFORME** o **REABRIR** junto al código. También se entienden “no estoy conforme” y “no se resolvió”.'
       ],
       warnings: [
+        'Si WhatsApp está deshabilitado, el sistema solo registra el aviso internamente. Si el envío falla, se reintenta y puede quedar sin entregar. Que Meta acepte el envío no confirma que haya llegado a tu teléfono.',
         '“No encontré ese reclamo asociado a este número. Revisá el código y probá de nuevo.” Solo se aceptan respuestas desde el número con el que se registró el reclamo.',
         'Reclamos hechos desde el **sitio web**: el aviso puede llegar a tu WhatsApp, pero los botones y los comandos responden “No encontré ese reclamo asociado a este número…”. Por ahora, la respuesta solo funciona para reclamos registrados por WhatsApp.',
         'Si en el sitio web dejaste **solo un correo**, no te llegan avisos: todavía no hay envío por correo. Consultá el estado desde [[Seguimiento de reclamo]].',
@@ -281,10 +282,10 @@ window.SS_GUIDE = {
       table: {
         columns: ['Resultado del agente', 'Efecto sobre el reclamo', 'Qué hace el administrador'],
         rows: [
-          ['Resuelto', 'Pasa a **resuelto** y se notifica al ciudadano.', 'Revisar resolución (Aprobada) y después Cerrar reclamo.'],
+          ['Resuelto', 'Pasa a **resuelto**; admite aviso según la configuración.', 'Revisar resolución (Aprobada) y después Cerrar reclamo.'],
           ['No resuelto', 'Queda en **en_proceso**; la parada queda visitada.', 'Evaluar el caso. No vuelve solo a otra ruta.'],
           ['Requiere nueva visita', 'Queda en **en_proceso**; la parada queda reprogramada.', 'Hoy no se replanifica automáticamente: la asignación anterior sigue vigente.'],
-          ['No corresponde', 'Pasa a **rechazado** y se notifica al ciudadano; la parada queda omitida.', 'El panel no ofrece Revisar ni Cerrar en ese estado.']
+          ['No corresponde', 'Pasa a **rechazado** y la parada queda omitida; el estado admite aviso según la configuración.', 'El panel no ofrece Revisar ni Cerrar en ese estado.']
         ],
         note: 'El detalle exacto de cada transición está en el relevamiento técnico (CORE 3).'
       },
@@ -466,7 +467,7 @@ window.SS_GUIDE = {
   troubleshooting: [
     { roles: ['ciudadano'], problem: 'El asistente dice que la dirección está fuera del municipio.', cause: 'La dirección es ambigua o el geocodificador devolvió otra localidad.', fix: 'Agregá altura o una esquina. Si pasa con todas las direcciones, el administrador debe revisar **Ciudad para geocodificación** y las áreas permitidas.' },
     { roles: ['ciudadano'], problem: 'El seguimiento web no encuentra el reclamo.', cause: 'El código o el contacto no coinciden con los del alta. Del teléfono solo cuentan los dígitos, y deben coincidir con el final del número guardado.', fix: 'Usá el mismo teléfono o correo con el que lo registraste. Si fue por WhatsApp, escribí el número completo con 549 adelante (por ejemplo, 5493415551234).' },
-    { roles: ['ciudadano'], problem: 'No me llegan avisos de cambio de estado.', cause: 'El reclamo tiene solo un correo (no hay envío por correo), el cambio fue a “pendiente” o lo provocó tu propia respuesta.', fix: 'Consultá el estado desde [[Seguimiento de reclamo]] o con **ESTADO REC-…** por WhatsApp.' },
+    { roles: ['ciudadano'], problem: 'No me llegan avisos de cambio de estado.', cause: 'El reclamo no tiene teléfono, el estado no está habilitado para avisos, el cambio lo provocó tu propia respuesta, WhatsApp no está habilitado o el envío falló.', fix: 'Consultá el estado desde [[Seguimiento de reclamo]] o con **ESTADO REC-…** por WhatsApp.' },
     { roles: ['ciudadano'], problem: 'Toqué un botón del aviso y respondió “No encontré ese reclamo asociado a este número…”.', cause: 'El reclamo se registró desde el sitio web. Las respuestas por WhatsApp solo se aceptan para reclamos registrados por WhatsApp.', fix: 'Consultá el estado desde el sitio. Si el problema volvió, registrá un nuevo reclamo.' },
     { roles: ['agente'], problem: '“No tienes rutas asignadas.”', cause: 'No hay una ruta confirmada para tu usuario, o tu usuario no tiene rol AGENT.', fix: 'Pedile al administrador que confirme la ruta (paso 4) y que verifique tu rol en **Usuarios**.' },
     { roles: ['agente'], problem: 'No puedo adjuntar evidencia.', cause: 'El archivo supera 5 MB, tiene un formato no admitido o el trabajo todavía no se registró.', fix: 'Primero [[Cerrar trabajo]]; después adjuntá JPG, PNG, WEBP, MP4 o PDF de hasta 5 MB.' },
