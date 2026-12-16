@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e2c">
+  <meta name="description" content="SmartService. Instructivo de uso por rol: ciudadano, agente de campo, administrador municipal y soporte técnico.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SmartService — Instructivo de uso</title>
+  <script>
+    if (location.pathname.endsWith('/instructivo')) {
+      history.replaceState(history.state, '', `${location.pathname}/${location.search}${location.hash}`);
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23102e2c'/%3E%3Cpath d='M16 43V21h15v22h17V21' fill='none' stroke='%23c9f278' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+  <header class="top">
+    <a class="brand" href="#inicio" aria-label="SmartService, inicio del instructivo"><img src="assets/logo.webp" alt="SmartService"></a>
+    <span class="caption">Instructivo de uso</span>
+    <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="search" type="search" autocomplete="off" placeholder="Buscar: “código”, “ruta”, “evidencia”, “REABRIR”…" aria-label="Buscar en el instructivo"><span id="search-count" class="search-count" aria-live="polite"></span></label>
+    <nav class="top-links" aria-label="Otros materiales">
+      <a href="../defensa/" title="Presentación de negocio (Parte 1)">Defensa</a>
+      <a href="../defensa-tecnica/" title="Presentación técnica (circuitos CORE)">Defensa técnica</a>
+      <button id="print" type="button" title="Imprimir o guardar como PDF">Imprimir</button>
+    </nav>
+  </header>
+  <div class="rolebar" role="group" aria-label="Filtrar por rol" id="rolebar"></div>
+  <div class="layout">
+    <nav id="toc" class="toc" aria-label="Índice del instructivo"></nav>
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+  <button id="up" class="up" type="button" aria-label="Volver arriba" hidden>↑</button>
+  <noscript><div class="noscript">Activá JavaScript para ver el instructivo.</div></noscript>
+</body>
+</html>
